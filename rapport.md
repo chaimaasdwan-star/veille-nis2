@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 29/11/2026 06:52 UTC — 160 élément(s) sur 60 jours_
+_Mise à jour : 30/11/2026 07:13 UTC — 159 élément(s) sur 60 jours_
 
 ## UE
 
@@ -174,7 +174,6 @@ _Mise à jour : 29/11/2026 06:52 UTC — 160 élément(s) sur 60 jours_
 | 2026-10-05 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 : ce qu’il faut attendre du projet de loi examiné à l’Assemblée nationale - Silicon.fr](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0plWXhkcTNuSFhlWUg0ZWJ3RnZjVF9pY0NzQWhVV1A3bGlkREJRdWg5RkE5RUY1dnRVWjB2WmZqa2hBR0NQUXJPRDA5TnBjcDdVbDA1eWFBNWc4WXJ2LUMxQzU3TDUwMWdxbFJTaEJWUm5nVTRueEVOUXUzbTFhUVc2bXROUGUyXzFXZ29XNTVfOFh5OTZkZGl2empDOUtWX25QSEhpOU9zaTZsbEQ3TmwwWHlYMk8xQk8tOXdQbnPSAcYBQVVfeXFMTmZ3WU1CNHNWcmdadXNtR0NDc1NEcWtaX1Q0M2lsVWFnOWx0TVJUNExqc3pRdVdXRkVMc2MzSTNtalJUWkVvd1ptYlk2VTlSNV9lOWtCOFdxbExmeURCTUFMbHlJRGhzZUZHenRaa0xENlBPMi1sa3JuZnJ0cHZ1OElzWnA4bmlDNVhJR3NzSEJIVjBoUU1fZXIxWHAxRTBvSGRGNlRYbHBfUDBkSmZ0dU42dmx2N21qODBtNlFTYUJpb3ZycTZ3?oc=5) |
 | 2026-10-02 | NIS 2 | Presse - NIS 2 (Google Actualités) | [La transposition de NIS 2 entre dans sa phase finale - ChannelNews](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNENaZ3pONWdsSjVZZWdlR1hoUk1hYlp2dGpuOUFLaWdscEhkUzRSOXBIa1NQSVNac2NSRFZ2U0RBTzhJVThTNEVpbGJ6VUd1OTdham5qV1VlUW44dzcyb212a2k0WHU4WU8yUnVmemc2VFNVUVRfUW5vSnVWdThaTGx1SXBCQVpubnlmZnltcw?oc=5) |
 | 2026-10-02 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Panorama NIS2 : un défaut d’inventaire plus qu’une incapacité à remédier - ITforBusiness.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdENwMDhPcDRGMy05M1I5SzltUFQzcldfby12UGNfWFpMak5KMWxNM2xFRmRCcFNaRkg4QW9NdS1jaXlFRVJVSTMwRUszc3BzampPdFh6NGE0UVdWMkhEYU42ZVhYWU5uU3Fna0VnczhNaV9sN21pUDlfSWJtSWFabU8yLVlvQVRFU0pubnpLYXpBLUlCNEVmV0VueVZjYU5SNWhUZ3BpNA?oc=5) |
-| 2026-10-01 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Transposition NIS 2 France : entreprises concernées, date et ce que le droit impose déjà - Kohen Avocats](https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFB2TlpYMVlNbmpiQjhqWHNTRnl3M3RXU09mSlREdmRKUzJKTFM5MVFCYVNJdTJzcmVzSWRkWEpVSVVTSzZhSERfZnBOSmRnWlFwWHRRR1hBbW56UkhWbUZibXM4N0JmSEl6YVNPZl9fWHpSNU1GdnE0dnZza3pGTnRUeE9jczBpb1NpRnBsdkoyU3ItQm96aW1EMzd0enVhOXVYdkg0RnFBZjV4?oc=5) |
 
 ## Sources surveillées (13)
 

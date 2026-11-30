@@ -270,16 +270,6 @@
    "date": "2026-10-21T07:00:00+00:00",
    "type": "article"
   },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFB2TlpYMVlNbmpiQjhqWHNTRnl3M3RXU09mSlREdmRKUzJKTFM5MVFCYVNJdTJzcmVzSWRkWEpVSVVTSzZhSERfZnBOSmRnWlFwWHRRR1hBbW56UkhWbUZibXM4N0JmSEl6YVNPZl9fWHpSNU1GdnE0dnZza3pGTnRUeE9jczBpb1NpRnBsdkoyU3ItQm96aW1EMzd0enVhOXVYdkg0RnFBZjV4?oc=5": {
-   "titre": "Transposition NIS 2 France : entreprises concernées, date et ce que le droit impose déjà - Kohen Avocats",
-   "source": "Presse - NIS 2 (Google Actualités)",
-   "pays": "Presse",
-   "themes": [
-    "NIS 2"
-   ],
-   "date": "2026-10-01T07:00:00+00:00",
-   "type": "article"
-  },
   "https://news.google.com/rss/articles/CBMikwJBVV95cUxOVUFBR3JCN1g4Y1ZrVUxnRjZfdTE0Njh6TGhiV3phRHd4S25tTkQzMVpDX0pSU0tCWTZKZWFjRDQtSWw1cTR3cjdpMEVNdHAyRzdtZ3AwdXUyWGo0dEt4aFI1TkR5dHFRTEowU1JvVHByRHMzbm13UFBrd1VVV1pzdFJZMHB1cy1uWmxwMUdlUUdYUWJudlh1TmMtYlE4eTN1dlhQVy1tdjFkaUlzQ1g1Wk1oV0lIYVZ3eDVRaWcxQjZ2SEJid21QOENXM2dWdk9TTUk2WjY0UE00U1RsZGFtR0NrSDRONWtfRHZfVUswcm1WTzV2SlhMbmxDZEVIVXJGUTBBVmlmMjdDcVd0aWxBcXN2WQ?oc=5": {
    "titre": "Plusieurs supermarchés victimes d'une cyberattaque contre leurs systèmes de réfrigération, des millions perdus en denrées alimentaires - La Crème Du Gaming",
    "source": "Presse - NIS 2 agroalimentaire (Google Actualités)",
@@ -1668,79 +1658,79 @@
    "depuis": "2026-11-02T13:32:36.518909+00:00",
    "dernier_changement": "2026-11-24T06:56:44.491212+00:00",
    "ok": true,
-   "derniere_verif": "2026-11-29T06:51:52.884546+00:00"
+   "derniere_verif": "2026-11-30T07:13:07.774613+00:00"
   },
   "https://www.enisa.europa.eu/news": {
    "depuis": "2026-11-02T13:32:36.850106+00:00",
    "dernier_changement": "2026-11-11T06:53:47.898970+00:00",
    "ok": true,
-   "derniere_verif": "2026-11-29T06:51:53.369294+00:00"
+   "derniere_verif": "2026-11-30T07:13:08.076502+00:00"
   },
   "https://cert.cyber.gouv.fr/feed/": {
    "depuis": "2026-11-02T13:32:37.138087+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-11-29T06:51:53.515395+00:00"
+   "derniere_verif": "2026-11-30T07:13:08.386587+00:00"
   },
   "https://www.service-public.gouv.fr/abonnements/rss/actu-actu-pro.rss": {
    "depuis": "2026-11-02T13:32:38.519383+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-11-29T06:51:55.085648+00:00"
+   "derniere_verif": "2026-11-30T07:13:09.703778+00:00"
   },
   "https://cyber.gouv.fr/actualites/": {
    "depuis": "2026-11-02T13:32:39.273270+00:00",
    "dernier_changement": "2026-11-28T06:54:27.032165+00:00",
    "ok": true,
-   "derniere_verif": "2026-11-29T06:51:56.131864+00:00"
+   "derniere_verif": "2026-11-30T07:13:10.370143+00:00"
   },
   "https://cyber.gouv.fr/la-directive-nis-2": {
    "depuis": "2026-11-02T13:32:40.165751+00:00",
    "dernier_changement": "2026-11-28T06:54:27.960068+00:00",
    "ok": true,
-   "derniere_verif": "2026-11-29T06:51:57.379924+00:00"
+   "derniere_verif": "2026-11-30T07:13:11.506660+00:00"
   },
   "https://monespacenis2.cyber.gouv.fr/": {
    "depuis": "2026-11-02T13:32:41.777185+00:00",
    "dernier_changement": "2026-11-20T06:56:48.846961+00:00",
    "ok": true,
-   "derniere_verif": "2026-11-29T06:51:59.189799+00:00"
+   "derniere_verif": "2026-11-30T07:13:13.234768+00:00"
   },
   "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731": {
    "depuis": "2026-11-02T13:32:42.343778+00:00",
    "dernier_changement": "2026-11-24T06:56:51.677978+00:00",
    "ok": true,
-   "derniere_verif": "2026-11-29T06:52:00.935440+00:00"
+   "derniere_verif": "2026-11-30T07:13:14.786276+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:42.896607+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-11-29T06:52:01.430627+00:00"
+   "derniere_verif": "2026-11-30T07:13:15.079523+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2+agroalimentaire&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:43.181826+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-11-29T06:52:01.658901+00:00"
+   "derniere_verif": "2026-11-30T07:13:15.328708+00:00"
   },
   "https://kill-the-newsletter.com/feeds/xsvkrhjdxrg6xayccm5zncq5ha0naayexxddpzbl.xml": {
    "depuis": "2026-11-02T13:32:43.605091+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-11-29T06:52:02.165057+00:00"
+   "derniere_verif": "2026-11-30T07:13:15.796700+00:00"
   },
   "https://messervices.cyber.gouv.fr/nis2/": {
    "depuis": "2026-11-02T17:28:55.527890+00:00",
    "dernier_changement": "2026-11-20T06:56:49.829178+00:00",
    "ok": true,
-   "derniere_verif": "2026-11-29T06:52:00.107847+00:00"
+   "derniere_verif": "2026-11-30T07:13:14.132572+00:00"
   },
   "https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth.xml": {
    "depuis": "2026-11-02T17:39:12.129449+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-11-29T06:52:03.140709+00:00"
+   "derniere_verif": "2026-11-30T07:13:16.672068+00:00"
   }
  }
 }
