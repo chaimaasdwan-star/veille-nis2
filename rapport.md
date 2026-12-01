@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 30/11/2026 07:13 UTC — 159 élément(s) sur 60 jours_
+_Mise à jour : 01/12/2026 08:08 UTC — 160 élément(s) sur 60 jours_
 
 ## UE
 
@@ -16,6 +16,9 @@ _Mise à jour : 30/11/2026 07:13 UTC — 159 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-01 | NIS 2, Agroalimentaire | ANSSI - MesServicesCyber NIS 2 | [La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée](https://messervices.cyber.gouv.fr/nis2/) |
+| 2026-12-01 | NIS 2, Agroalimentaire | ANSSI - MonEspaceNIS2 | [La page « ANSSI - MonEspaceNIS2 » a été modifiée](https://monespacenis2.cyber.gouv.fr/) |
+| 2026-12-01 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0280 DU 01 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/znim8iku84hkxmz2clbajhntge7ijsro2inaykr1.html) |
 | 2026-11-28 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0279 DU 29 NOVEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/01dmplwtiqvxc2axbht1xjtwkuygc7fuvgxeni68.html) |
 | 2026-11-28 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
 | 2026-11-28 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
@@ -172,8 +175,6 @@ _Mise à jour : 30/11/2026 07:13 UTC — 159 élément(s) sur 60 jours_
 | 2026-10-06 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Un cybermois placé sous le signe des fuites de données, la discussion autour de NIS2 de nouveau reportée - Banque des Territoires](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ2pmTzg5WUQ0UmRQVXRGbmptbDJ4eGZKaURGTmNLWnYxY3dhaEtLTEdvbkpOcDJFMGxzZlE1MjVaZ21kdGdnRVRvLVZ1dC1qbXNEZkh1amtPTFA2Wjd6Wm9YVk1OczV5Ni1aOGtuN3AxS0o5Z25tNTY1VGJJV0VkcHVGRXpCUWVWc1RsNXNzeks0NlhaT0hyOWdsVXJ6WWJjNHd3YUZqdUh5ZGl3Rk1janBDUk5NQnpnZXhrMnlaSDRwdU9MdVVYRW9R?oc=5) |
 | 2026-10-06 | NIS 2 | Presse - NIS 2 (Google Actualités) | [AVIS D’EXPERT – NIS 2 & REC : attendre leur transposition serait déjà prendre du retard - Solutions-Numeriques](https://news.google.com/rss/articles/CBMiugFBVV95cUxNR212YnEtUWlaVEZDSUZROG9ZcV9nZjk4Q0FoODhTaTRsN2x4WC1MMDlKenJ2aXp4bXRoRi1YWEF6SW9ITTBSNHpSX0RNc0FyNU13Tm80MlRQSXlCTGh2SUlJMGpwMk1GSUxWSm94eWo5Vk52bmZzLWRKdzdjYnNzMnczNm1xSnpMWmpQTFNSMU5HUW9NRWJPRkxWRS1KYThlVlpxbS1TLUZzRnA3T3BmX2FZaklHQkVOT0E?oc=5) |
 | 2026-10-05 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 : ce qu’il faut attendre du projet de loi examiné à l’Assemblée nationale - Silicon.fr](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0plWXhkcTNuSFhlWUg0ZWJ3RnZjVF9pY0NzQWhVV1A3bGlkREJRdWg5RkE5RUY1dnRVWjB2WmZqa2hBR0NQUXJPRDA5TnBjcDdVbDA1eWFBNWc4WXJ2LUMxQzU3TDUwMWdxbFJTaEJWUm5nVTRueEVOUXUzbTFhUVc2bXROUGUyXzFXZ29XNTVfOFh5OTZkZGl2empDOUtWX25QSEhpOU9zaTZsbEQ3TmwwWHlYMk8xQk8tOXdQbnPSAcYBQVVfeXFMTmZ3WU1CNHNWcmdadXNtR0NDc1NEcWtaX1Q0M2lsVWFnOWx0TVJUNExqc3pRdVdXRkVMc2MzSTNtalJUWkVvd1ptYlk2VTlSNV9lOWtCOFdxbExmeURCTUFMbHlJRGhzZUZHenRaa0xENlBPMi1sa3JuZnJ0cHZ1OElzWnA4bmlDNVhJR3NzSEJIVjBoUU1fZXIxWHAxRTBvSGRGNlRYbHBfUDBkSmZ0dU42dmx2N21qODBtNlFTYUJpb3ZycTZ3?oc=5) |
-| 2026-10-02 | NIS 2 | Presse - NIS 2 (Google Actualités) | [La transposition de NIS 2 entre dans sa phase finale - ChannelNews](https://news.google.com/rss/articles/CBMijwFBVV95cUxNNENaZ3pONWdsSjVZZWdlR1hoUk1hYlp2dGpuOUFLaWdscEhkUzRSOXBIa1NQSVNac2NSRFZ2U0RBTzhJVThTNEVpbGJ6VUd1OTdham5qV1VlUW44dzcyb212a2k0WHU4WU8yUnVmemc2VFNVUVRfUW5vSnVWdThaTGx1SXBCQVpubnlmZnltcw?oc=5) |
-| 2026-10-02 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Panorama NIS2 : un défaut d’inventaire plus qu’une incapacité à remédier - ITforBusiness.fr](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdENwMDhPcDRGMy05M1I5SzltUFQzcldfby12UGNfWFpMak5KMWxNM2xFRmRCcFNaRkg4QW9NdS1jaXlFRVJVSTMwRUszc3BzampPdFh6NGE0UVdWMkhEYU42ZVhYWU5uU3Fna0VnczhNaV9sN21pUDlfSWJtSWFabU8yLVlvQVRFU0pubnpLYXpBLUlCNEVmV0VueVZjYU5SNWhUZ3BpNA?oc=5) |
 
 ## Sources surveillées (13)
 
