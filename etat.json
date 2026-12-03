@@ -1757,15 +1757,47 @@
    ],
    "date": "2026-12-01T23:43:44+00:00",
    "type": "article"
+  },
+  "https://cyber.gouv.fr/actualites/#2026-12-03": {
+   "titre": "La page « ANSSI - actualités » a été modifiée",
+   "lien": "https://cyber.gouv.fr/actualites/",
+   "source": "ANSSI - actualités",
+   "pays": "France",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-03T08:08:11.055646+00:00",
+   "type": "page modifiée"
+  },
+  "https://cyber.gouv.fr/la-directive-nis-2#2026-12-03": {
+   "titre": "La page « ANSSI - page NIS 2 » a été modifiée",
+   "lien": "https://cyber.gouv.fr/la-directive-nis-2",
+   "source": "ANSSI - page NIS 2",
+   "pays": "France",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-03T08:08:11.966691+00:00",
+   "type": "page modifiée"
+  },
+  "https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/pjwdxjwm4i03zd5uhtw84csandct8ghd357bwol1.html": {
+   "titre": "[LEGIFRANCE] JORF No 0282 DU 03 DECEMBRE 2026",
+   "source": "Journal officiel - sommaire quotidien",
+   "pays": "France",
+   "themes": [
+    "Agroalimentaire"
+   ],
+   "date": "2026-12-03T01:57:28+00:00",
+   "type": "article"
   }
  },
  "pages": {
   "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive": "8357a4eab5d36396164b8cc6139a415f96445583105162ef861676ff3e73fbe5",
   "https://www.enisa.europa.eu/news": "5f80cc5a3790a501788d6a8a0e109b317dddf43d34477860931a7540928a19a0",
-  "https://cyber.gouv.fr/la-directive-nis-2": "490df6494b9b85060e9de64abb2e5c5d55a8ee9f186b4f3aad5eb81e6ce1e89c",
+  "https://cyber.gouv.fr/la-directive-nis-2": "94b01c53c7bea5bb5654f9278fd9be10865dbaa992a9aada25ce0883afe6db26",
   "https://monespacenis2.cyber.gouv.fr/": "f3344fd0a6318aab5eb399afc4c374aea958c8cb163d34ecf4635472185f9257",
   "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731": "2c615b10564697b816f86ff18463edfe476781a7c0bd7216a0367f6963569209",
-  "https://cyber.gouv.fr/actualites/": "efd6a818fa8ed928c2d0502fa507bef7bc5b4752a97a388934ac0d8c2cfe9378",
+  "https://cyber.gouv.fr/actualites/": "796199dd90a7b7979d9efdf24af094a076e8e63334ad22e618c25536fb0550ad",
   "https://messervices.cyber.gouv.fr/nis2/": "f3344fd0a6318aab5eb399afc4c374aea958c8cb163d34ecf4635472185f9257"
  },
  "statut": {
@@ -1773,79 +1805,79 @@
    "depuis": "2026-11-02T13:32:36.518909+00:00",
    "dernier_changement": "2026-11-24T06:56:44.491212+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:40.706563+00:00"
+   "derniere_verif": "2026-12-03T08:08:07.704008+00:00"
   },
   "https://www.enisa.europa.eu/news": {
    "depuis": "2026-11-02T13:32:36.850106+00:00",
    "dernier_changement": "2026-11-11T06:53:47.898970+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:41.098389+00:00"
+   "derniere_verif": "2026-12-03T08:08:08.411621+00:00"
   },
   "https://cert.cyber.gouv.fr/feed/": {
    "depuis": "2026-11-02T13:32:37.138087+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:41.224600+00:00"
+   "derniere_verif": "2026-12-03T08:08:08.487986+00:00"
   },
   "https://www.service-public.gouv.fr/abonnements/rss/actu-actu-pro.rss": {
    "depuis": "2026-11-02T13:32:38.519383+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:43.010485+00:00"
+   "derniere_verif": "2026-12-03T08:08:10.413520+00:00"
   },
   "https://cyber.gouv.fr/actualites/": {
    "depuis": "2026-11-02T13:32:39.273270+00:00",
-   "dernier_changement": "2026-11-28T06:54:27.032165+00:00",
+   "dernier_changement": "2026-12-03T08:08:11.055630+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:43.670238+00:00"
+   "derniere_verif": "2026-12-03T08:08:11.055630+00:00"
   },
   "https://cyber.gouv.fr/la-directive-nis-2": {
    "depuis": "2026-11-02T13:32:40.165751+00:00",
-   "dernier_changement": "2026-11-28T06:54:27.960068+00:00",
+   "dernier_changement": "2026-12-03T08:08:11.966675+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:44.541843+00:00"
+   "derniere_verif": "2026-12-03T08:08:11.966675+00:00"
   },
   "https://monespacenis2.cyber.gouv.fr/": {
    "depuis": "2026-11-02T13:32:41.777185+00:00",
    "dernier_changement": "2026-12-01T08:08:50.816317+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:46.547637+00:00"
+   "derniere_verif": "2026-12-03T08:08:13.554009+00:00"
   },
   "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731": {
    "depuis": "2026-11-02T13:32:42.343778+00:00",
    "dernier_changement": "2026-12-02T08:04:48.676374+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:48.676374+00:00"
+   "derniere_verif": "2026-12-03T08:08:15.515329+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:42.896607+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:49.280979+00:00"
+   "derniere_verif": "2026-12-03T08:08:15.904229+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2+agroalimentaire&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:43.181826+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:49.709160+00:00"
+   "derniere_verif": "2026-12-03T08:08:16.197707+00:00"
   },
   "https://kill-the-newsletter.com/feeds/xsvkrhjdxrg6xayccm5zncq5ha0naayexxddpzbl.xml": {
    "depuis": "2026-11-02T13:32:43.605091+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:50.782622+00:00"
+   "derniere_verif": "2026-12-03T08:08:16.771512+00:00"
   },
   "https://messervices.cyber.gouv.fr/nis2/": {
    "depuis": "2026-11-02T17:28:55.527890+00:00",
    "dernier_changement": "2026-12-01T08:08:51.919486+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:47.851730+00:00"
+   "derniere_verif": "2026-12-03T08:08:14.738499+00:00"
   },
   "https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth.xml": {
    "depuis": "2026-11-02T17:39:12.129449+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-02T08:04:52.003578+00:00"
+   "derniere_verif": "2026-12-03T08:08:18.169597+00:00"
   }
  }
 }

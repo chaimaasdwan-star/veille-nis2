@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 02/12/2026 08:04 UTC — 170 élément(s) sur 60 jours_
+_Mise à jour : 03/12/2026 08:08 UTC — 173 élément(s) sur 60 jours_
 
 ## UE
 
@@ -16,6 +16,9 @@ _Mise à jour : 02/12/2026 08:04 UTC — 170 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-03 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
+| 2026-12-03 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
+| 2026-12-03 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0282 DU 03 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/pjwdxjwm4i03zd5uhtw84csandct8ghd357bwol1.html) |
 | 2026-12-02 | NIS 2 | Assemblée nationale - dossier loi Résilience (NIS 2) | [La page « Assemblée nationale - dossier loi Résilience (NIS 2) » a été modifiée](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731) |
 | 2026-12-01 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0281 DU 02 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/s53p8oqfbp0ijq8z3l3fl2k9jp9rr242ocvimwea.html) |
 | 2026-12-01 | NIS 2, Agroalimentaire | ANSSI - MesServicesCyber NIS 2 | [La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée](https://messervices.cyber.gouv.fr/nis2/) |
