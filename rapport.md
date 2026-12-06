@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 05/12/2026 15:06 UTC — 180 élément(s) sur 60 jours_
+_Mise à jour : 06/12/2026 15:05 UTC — 180 élément(s) sur 60 jours_
 
 ## UE
 
@@ -18,6 +18,7 @@ _Mise à jour : 05/12/2026 15:06 UTC — 180 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-05 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0285 DU 06 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/ubhsziv8xkta6kuqn0650e6q7hjhethheq471gyz.html) |
 | 2026-12-05 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
 | 2026-12-05 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
 | 2026-12-05 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0284 DU 05 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/qi6psoyza9ydqt2twi48pn4kl7xn1p93thj7m8un.html) |
@@ -113,6 +114,7 @@ _Mise à jour : 05/12/2026 15:06 UTC — 180 élément(s) sur 60 jours_
 | 2026-11-19 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Loi Résilience NIS2 : ce qui attend les entreprises sur le numérique - Leptidigital](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPckRLWHhibnpwTi1zOWRYcDhjUVVGRGJzUWgzbHptVVZ4MjBHcWVVSFh0M1VtWVNOQWJVSFZIV2ROaHd3OHU0U29Kdk5KeUdzSGJDZ1hWRjkzc3Y1WlczR2s3c1hjckV2NTRrQzJhQW9OWElJM3czRjA4OFF3eEpDXy1OU2dxd1FLdzM2bnIxSVJseHJOX1BXSTY3RzVfS0FTbVpNY0JYaU51aGRWMWxsUlBrek1pWmNNWFpONk0tc3YwMGpwX0FrYTBJRUZIVDBLNnItZWF1enA?oc=5) |
 | 2026-11-19 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Liste de contrôle pour la conformité à la directive NIS2 - IBM](https://news.google.com/rss/articles/CBMickFVX3lxTE13b1E5VkJ0V1FKWkRnZHc3VWt1RnZsX1lDelJKbkZWUG85dmJyZ3Q3cjdmc3NZRU9IMk5ZRFdNc3BSM0wtZ05OTjRCQi1uTUxlOEZha2JZNEktb2RTWEFIekhpaGM2djFIakRNVk9mV2pkZw?oc=5) |
 | 2026-11-19 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2, deux ans de retard et bientôt le vote final… et ensuite ? - L'Usine Digitale](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMUh2bWRjdTdyVW1GeFMyejhwS1dhd2R5TGxQWVZBWktad01ZOUVqOGhUM00xWm5zUEt5eUpFSXVOeW9qTVB3d0Y2ZWRnQ0NpcGlLZWo1YXNDNXZnTTlveURRS2IyNVliUnZzVGVWN2p1Q2hSalhHcTJnNHZiRW5OdHpRaEFXOXVvSHBSenVKRXhoUy1LTWpPbzhvay1vM1hsTmE1NzA1SkdZSnE5QmVjMzV1WWlIY3M1OW1KYkRrOHJoX25pQ3R2cVhxNy1kWFZYMjlrYXhPWGVwUFNQdmN0MWFDVGc3Zw?oc=5) |
+| 2026-11-19 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 : la France adopte enfin sa loi pour renforcer la cybersécurité - CNET France](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUxITmViWGRpWTBTWFd5am1GWGVNRG1mNHVURDhKYW9IdFA3cGI2c1JSaFlscHlkc3ZFc2t0T3otX0ZQbEJlYjVWZktBN3VEVENSQVVHbWNxYnlYeGotZXc5NkF4QnNKUklmdVZ0cnBPS3NhVFg2NkZaUmlGdUF0MkZVeUIybmZ5VVlUWEVsaVpVSWZoQTlmYkpIamZLUXV4UFRLVHFCSUZLUQ?oc=5) |
 | 2026-11-19 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 : les incidents graves devront être signalés en 24 puis 72 heures - Juriguide](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRUkxYTFOa0VHdGFpM3I0ZWtGaTVGaVcwSXZESXRLNzROMjNFbkxuM3RuYkVNeU1Nb3RNNDkyTzhReUZNUXh3VFJBT1BjbkczNWFJWnFIcE55eEctSHlMZWZ4OFZiT1plUTAxMFFDSzVXcVpmTWM2SUFFQjlXSld1X1dMdFpYUTlfUW5Od010Vl8wZlBBeGJidVJDZEd0LWM?oc=5) |
 | 2026-11-19 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Cybersécurité : les éditeurs de logiciels écartés d’un classement automatique - Juriguide](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUW93QjlzRHZXWTRYSW44c0s5emI3clpEb1kwWC1aNTFtNVE3UUVtNDJFanRFbzNhZlE2OGg0R1dOQ2ZvdDZzR0VjVl9zZE10LXNKRjF3dDdGU0ZDX0JRSXNfdkNPUFgyNk9nZjhyRnc0c3M4bjZab3g2N1RlMEx3SkRzZ09VWVE5THp4WDZubmNacXJzZXd4QUhfZEpMcXh0SWNhMFhJQTVuN1k?oc=5) |
 | 2026-11-18 | NIS 2 | Presse - NIS 2 (Google Actualités) | [L’Assemblée nationale adopte la loi Résilience en première lecture - ChannelNews](https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHQtX0h2b0hJUmNsWEJYQS0yWHJGU1luZVVsQzFCaThRU2Q4dUVENlFMV2l6N2dlNVdZaHBYbEVPaURPanRRcTNROE4yZko5LXdaaVczbHJ2aGhyQWVlNFhrODI0OWVvUUNaM2t4bWhfdS1ydjEzWTZlcEV3Q2oybnlORlJhcGNHTGhRVkdjRHFWUUVHa2g2eTBveW5ZaTZh?oc=5) |
@@ -193,14 +195,12 @@ _Mise à jour : 05/12/2026 15:06 UTC — 180 élément(s) sur 60 jours_
 | 2026-10-09 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Comment gérer sa conformité RGPD, DORA et NIS2 ? Formalize répond aux entreprises - Le Point](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUU4xelQ0aGhRSXZua2RFc3hNRE40T29TbUZ2TUI1TEdJU0gwQ2NqM1hFM1ZHTmZDVE1PTHE4TUZqd1pZM1FtNXViSGhVRXFYOFdxR1Z6a3REZWVHMy1oeVhTdUc3X1ZYaGFlakhKUEx5d0tlWEFLREkzUk1tSUJ2eFNNWERUVUVpWUQ0SXBUbmV2TWRpZTF0NVpIMTF5S3NfeHpyRS1BWVNhM3RYYk9ZSW5qLU1XdmZnRGxKRnBKdklYZHdpRExfM2JZQzhMUHlUWmJz?oc=5) |
 | 2026-10-08 | NIS 2 | Presse - NIS 2 agroalimentaire (Google Actualités) | [Cybersécurité : les banques en tête du classement NIS2 - lebigdata.fr](https://news.google.com/rss/articles/CBMidEFVX3lxTFBjSUR2Y2todmxFdWpCdEVTRHpuc3hMdXdLc0dwbmhRdG1ONFhMWV9tZzFEQ2pkcTk2dkotdWZkallPeUtSSkNENXJNN2dpRE1FTEhKcEpPcTYyZnRwVXU4Vko2NUxoWFZyck1pd0NfT3cxVUtW?oc=5) |
 | 2026-10-08 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Les Assises 2026 : pour NIS 2, petits mots, grands travaux - Silicon.fr](https://news.google.com/rss/articles/CBMie0FVX3lxTFBGRWh3c3M3emtSbFlrQ3pDaW90WlIzbjYtZzBwQWxhUTVGWVhtRDdTUUFPQUVJMzc3a1hlSWNTelNSOUplTlZPanFzMXdLakJEUnRyNXhaMnVzMXNRN09FS0xaWWFFcmQwWkdfV0xERWtRMDduZ3pEWjV1SdIBgAFBVV95cUxQT1Z1SkxfUzFiRXF4NndSdVZUdFFseG9rSWxxX3d4eFByaXZlczJIaEV2MmdLb2VrTHE5VnVCLXJfOE9Tb25pMWVaWUpCR1RnNEtrUzk3aGVIMUpDcS13ZFFOWXZtUlk4NmQzLW50NW5xaUlkOUMtU01Db1NyLWRqQg?oc=5) |
-| 2026-10-07 | NIS 2 | Presse - NIS 2 (Google Actualités) | [“Numérique pourri, cyber impossible”, derrière NIS2, le procès de la dette IT française - Alliancy](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQREpaZDZlSTE1TTcxUW9pYThwa1JwS3VBZ0N4WF9YZVV1RWE5RFZUejJzcVI3ZFRHTERuMnQzUkx5aFJ3YWpXcjhTdkFQbFB3SzlNRTlmMmVFd2NDMURYTl9MWFM4TEdiZDRzazhZdGhfbHl0bDgwaDV1T2JTZnl2RFdRR21YcnowQzhLTmZlck04Rzc5TkxxaGU0MnFBeXlGU1MxUDVaV1JLUFlVbEQ2blZsa016UU5EenpkS1FzYXdtSmVIS3B4NWVTYXc0TjVwemM5LWNn?oc=5) |
-| 2026-10-07 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Malgré l'explosion des cyberattaques et un vote au Sénat début 2025, la loi "résilience", qui porte sur le renforcement de la cybersécurité et des infrastructures critiques, voit son examen de nouveau reporté à l'Assemblée nationale - BFM](https://news.google.com/rss/articles/CBMingNBVV95cUxNUFM3VHJWZmNQUjhycXBwVkFFemtSdmN0N1phU1ZPU3VSOENxY0ZXRDN5OE1LX1JzdHNXWC1HM0sxcWNBb201dkR3OGRPczFwTHJUQzA4UWxsaFFkSFlrbXhQRGJYSl9aRWgteFhBQlNZY1hqc0VDQkl3MjNlRUwyei13bVJKZFZxNHlrMmlSMDh4Z21iT1BCSnoxOTl1UUY5dUhrOHBTdXJZcHU4ajVVTGoxcDNsOHFuU0pJWXdlOXVqTmtISW5PS1BLOEFEY2RyQXlUX0ZHODlHYnZtUmVCR0FzbVYyYnFFMjRic1JlWjRIQVV6djRJZVRXU2xybldUWDRkYnFJSXFjWFFEa3dCNUJUZVdXUU84NmhHTDJ0TWpZWkJlWlBCbHZNZzZuRlRwc3pOc2RBSHdnM2JzaExZUlNoVmVEdVNqeEMtaE5wRDZ3Y3Q0eDZzZ2Qwc1NnNnZaMkU4UHRxZm9WQ0NBSVpmSXA2LWljVXNHaXh6TzFWc241ZTNiVWltWF8tQjFWX3hpN1o2XzNNcXduT3RhQUE?oc=5) |
 
 ## Sources surveillées (13)
 
 | Pays | Source | État |
 |---|---|---|
-| UE | [Commission européenne - page NIS 2](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) | ❌ |
+| UE | [Commission européenne - page NIS 2](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) | ✅ |
 | UE | [ENISA - actualités](https://www.enisa.europa.eu/news) | ✅ |
 | France | [CERT-FR - toutes les publications](https://cert.cyber.gouv.fr/feed/) | ✅ |
 | France | [Service-Public - actualités entreprises](https://www.service-public.gouv.fr/abonnements/rss/actu-actu-pro.rss) | ✅ |
@@ -214,6 +214,3 @@ _Mise à jour : 05/12/2026 15:06 UTC — 180 élément(s) sur 60 jours_
 | France | [Newsletter ANSSI (MesServicesCyber)](https://kill-the-newsletter.com/feeds/xsvkrhjdxrg6xayccm5zncq5ha0naayexxddpzbl.xml) | ✅ |
 | France | [Journal officiel - sommaire quotidien](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth.xml) | ✅ |
 
-## Sources inaccessibles lors de la dernière collecte
-
-- Commission européenne - page NIS 2 : 503 Server Error: Service Unavailable for url: https://digital-strategy.ec.europa.eu/en/policies/nis2-directive
