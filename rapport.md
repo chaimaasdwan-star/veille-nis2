@@ -1,10 +1,11 @@
 # Veille NIS 2
-_Mise à jour : 06/12/2026 15:05 UTC — 180 élément(s) sur 60 jours_
+_Mise à jour : 07/12/2026 18:16 UTC — 180 élément(s) sur 60 jours_
 
 ## UE
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-07 | (à vérifier) | ENISA - actualités | [La page « ENISA - actualités » a été modifiée](https://www.enisa.europa.eu/news) |
 | 2026-12-04 | (à vérifier) | ENISA - actualités | [La page « ENISA - actualités » a été modifiée](https://www.enisa.europa.eu/news) |
 | 2026-12-04 | NIS 2 | Commission européenne - page NIS 2 | [La page « Commission européenne - page NIS 2 » a été modifiée](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) |
 | 2026-11-24 | NIS 2 | Commission européenne - page NIS 2 | [La page « Commission européenne - page NIS 2 » a été modifiée](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) |
@@ -18,6 +19,7 @@ _Mise à jour : 06/12/2026 15:05 UTC — 180 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-07 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
 | 2026-12-05 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0285 DU 06 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/ubhsziv8xkta6kuqn0650e6q7hjhethheq471gyz.html) |
 | 2026-12-05 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
 | 2026-12-05 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
@@ -193,8 +195,6 @@ _Mise à jour : 06/12/2026 15:05 UTC — 180 élément(s) sur 60 jours_
 | 2026-10-13 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 : la loi attend, les attaquants non - Silicon.fr](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQWNBUG5kZUREU1VZaU80bTlYRUsxN0hpYnp4bHZGdWlITFZkb2YwTlIwWnhhYTJPVG5jbmRRSWZ1bTlGczZtaVdBdF93UFVmUVgxZW9xV2F6dmVLVXVzZnZuYWN4R0ZLWkY2RGlQSmhjeHF4STFJYkNuVzBXN1JTcjF1MDJvbTBiXzliUEx3NNIBlAFBVV95cUxNQXBJbnJXZHVYZ1NhVjFSdmZYUXJCUTZITjBaRWFOOEl3czd3TXh2bThmRjR1NUxUZkJNbHhLdWh5NE1Oc3lTZmlYSkpCaHZYcVJRS0FUZFpGYVBKZ1Qwc1ZRek1zQlhMME9zcHB1ZG9RMmJacjlCTEtYLUFDekRsNGxQYUhTUUpZRUNPRE5FV0gyNXpo?oc=5) |
 | 2026-10-09 | NIS 2 | Presse - NIS 2 (Google Actualités) | [La transposition de NIS 2 à nouveau repoussée - ChannelNews](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3lxVG9GaTJzWnlSU3YtT2pMUS0zSlJaN0RiVDhUa0FBX095ZTlGc3pxOEdXcF9oNjhtMkZ2TFNrb0N1cm4tc1kwdUhHYlJNa1pza0k4VlF6MzZwNTFSUi1mZDRyN3ZtaTc2dVBtazJ4cE9EckxRSlMyVEl6TW01dTRZUVVCdw?oc=5) |
 | 2026-10-09 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Comment gérer sa conformité RGPD, DORA et NIS2 ? Formalize répond aux entreprises - Le Point](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUU4xelQ0aGhRSXZua2RFc3hNRE40T29TbUZ2TUI1TEdJU0gwQ2NqM1hFM1ZHTmZDVE1PTHE4TUZqd1pZM1FtNXViSGhVRXFYOFdxR1Z6a3REZWVHMy1oeVhTdUc3X1ZYaGFlakhKUEx5d0tlWEFLREkzUk1tSUJ2eFNNWERUVUVpWUQ0SXBUbmV2TWRpZTF0NVpIMTF5S3NfeHpyRS1BWVNhM3RYYk9ZSW5qLU1XdmZnRGxKRnBKdklYZHdpRExfM2JZQzhMUHlUWmJz?oc=5) |
-| 2026-10-08 | NIS 2 | Presse - NIS 2 agroalimentaire (Google Actualités) | [Cybersécurité : les banques en tête du classement NIS2 - lebigdata.fr](https://news.google.com/rss/articles/CBMidEFVX3lxTFBjSUR2Y2todmxFdWpCdEVTRHpuc3hMdXdLc0dwbmhRdG1ONFhMWV9tZzFEQ2pkcTk2dkotdWZkallPeUtSSkNENXJNN2dpRE1FTEhKcEpPcTYyZnRwVXU4Vko2NUxoWFZyck1pd0NfT3cxVUtW?oc=5) |
-| 2026-10-08 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Les Assises 2026 : pour NIS 2, petits mots, grands travaux - Silicon.fr](https://news.google.com/rss/articles/CBMie0FVX3lxTFBGRWh3c3M3emtSbFlrQ3pDaW90WlIzbjYtZzBwQWxhUTVGWVhtRDdTUUFPQUVJMzc3a1hlSWNTelNSOUplTlZPanFzMXdLakJEUnRyNXhaMnVzMXNRN09FS0xaWWFFcmQwWkdfV0xERWtRMDduZ3pEWjV1SdIBgAFBVV95cUxQT1Z1SkxfUzFiRXF4NndSdVZUdFFseG9rSWxxX3d4eFByaXZlczJIaEV2MmdLb2VrTHE5VnVCLXJfOE9Tb25pMWVaWUpCR1RnNEtrUzk3aGVIMUpDcS13ZFFOWXZtUlk4NmQzLW50NW5xaUlkOUMtU01Db1NyLWRqQg?oc=5) |
 
 ## Sources surveillées (13)
 
@@ -209,8 +209,12 @@ _Mise à jour : 06/12/2026 15:05 UTC — 180 élément(s) sur 60 jours_
 | France | [ANSSI - MonEspaceNIS2](https://monespacenis2.cyber.gouv.fr/) | ✅ |
 | France | [ANSSI - MesServicesCyber NIS 2](https://messervices.cyber.gouv.fr/nis2/) | ✅ |
 | France | [Assemblée nationale - dossier loi Résilience (NIS 2)](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731) | ✅ |
-| Presse | [Presse - NIS 2 (Google Actualités)](https://news.google.com/rss/search?q=NIS2&hl=fr&gl=FR&ceid=FR:fr) | ✅ |
-| Presse | [Presse - NIS 2 agroalimentaire (Google Actualités)](https://news.google.com/rss/search?q=NIS2+agroalimentaire&hl=fr&gl=FR&ceid=FR:fr) | ✅ |
+| Presse | [Presse - NIS 2 (Google Actualités)](https://news.google.com/rss/search?q=NIS2&hl=fr&gl=FR&ceid=FR:fr) | ❌ |
+| Presse | [Presse - NIS 2 agroalimentaire (Google Actualités)](https://news.google.com/rss/search?q=NIS2+agroalimentaire&hl=fr&gl=FR&ceid=FR:fr) | ❌ |
 | France | [Newsletter ANSSI (MesServicesCyber)](https://kill-the-newsletter.com/feeds/xsvkrhjdxrg6xayccm5zncq5ha0naayexxddpzbl.xml) | ✅ |
 | France | [Journal officiel - sommaire quotidien](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth.xml) | ✅ |
 
+## Sources inaccessibles lors de la dernière collecte
+
+- Presse - NIS 2 (Google Actualités) : 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=NIS2&hl=fr&gl=FR&ceid=FR:fr
+- Presse - NIS 2 agroalimentaire (Google Actualités) : 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=NIS2+agroalimentaire&hl=fr&gl=FR&ceid=FR:fr
