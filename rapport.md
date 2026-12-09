@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 08/12/2026 17:34 UTC — 184 élément(s) sur 60 jours_
+_Mise à jour : 09/12/2026 19:52 UTC — 188 élément(s) sur 60 jours_
 
 ## UE
 
@@ -19,6 +19,9 @@ _Mise à jour : 08/12/2026 17:34 UTC — 184 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-09 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
+| 2026-12-09 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
+| 2026-12-09 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0287 DU 09 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/fcwh9s5qcc8d4ectkjvrml7o42yzndfvdag49yl5.html) |
 | 2026-12-08 | (à vérifier) | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
 | 2026-12-08 | (à vérifier) | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
 | 2026-12-07 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0286 DU 08 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/tv2pjbvndlwyoe42faus5kpgtfgd7tuy5o3d1u2w.html) |
@@ -106,6 +109,7 @@ _Mise à jour : 08/12/2026 17:34 UTC — 184 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-08 | NIS 2 | Presse - NIS 2 (Google Actualités) | [AVIS D’EXPERT – NIS2, AI Act et RGPD, le coût caché d’une conformité en silos - Solutions-Numeriques](https://news.google.com/rss/articles/CBMirgFBVV95cUxOczY2R0gzRWZBXzZmVU5tVExBSlE2czFwWk1zbG9Ga0FnS3ZVRG00YkNjVHpDZzRGX29wMTJ6Zi1iYXdJXy1WN3FGMi1ZV3dNTFA5NkZERF9ZRmlQNC1ZbTN3QnhiMEU5RjA5NHFlb0NFQ3o4VnFsN2N1SEtkalplTDVIZlFDUmNzb2plUy16b2Jjd2x6dmFmazk4RGtBUEh3Wi1BREJacFhndjdid1E?oc=5) |
 | 2026-12-07 | NIS 2 | Presse - NIS 2 agroalimentaire (Google Actualités) | [Cybersécurité : 1 700 établissements bretons dans le viseur de la réglementation NIS 2 - Bretagne Économique](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnR2TmhySzNGMEtRZ0ZpZl9iZmtfcEU0dHNSNzE1dkxvTWxFSm40a3hyNTdYYmFwck5JbGNwX0xJd09EeDlpN2ZscV9MdEFZQXozQ2pTOGtuckh2MFBJbzRSbldONkk3RFVkZ1dIV3NmV1JOLWo1Mjc5ckZzcGNHUXhiLWlydk10X2wyZHRYWGZ1YVRIQmlRZ3ZfdmFTLWdkaHN0NlQ2My1EODd0V015cC1neWpGRV9Qa2FvU0ZEcUowRVpha2ctYWxSYmQ?oc=5) |
 | 2026-12-05 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Loi Résilience NIS2 : seuils et prestataires au Sénat (2026) - dpo partage](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRU94UWl5UUFJMzRDRWVfU1g3WUs1dF9pMy0tZ0ZXWmNzLUkxZEJXbzJwanN2Yk43WEc3RXhScTZFUEV5V3RoZTMzbUtNdFJWMHZLS2x1UFpFZksybkJxWHhpSU95VlRHMFhtdjNKdFpDZXBLSUM3MGRYZ1RrZFNIaWdDaGZiOTVJWnpv?oc=5) |
 | 2026-12-04 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Bretagne Cyber Alliance organise un tour spécial NIS2 - ChannelNews](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbThPVGp0Vlk0QlZzN3VVaFR1MTlOVXdrV2dPY09aWW5tWXVQbHUtczE0Z3BXYkhnTF9iRFA0R3UyYWQxaW0wYTVIX2ZrUXlyN3Z4MklXbElVWVFYemxyc3NNcDBreDBXWnpYajlaQ2ZuLVl3ZzBLWFppYXRxY3Z2WVh2WDFaWTQ2Q20yeFJwN24?oc=5) |
