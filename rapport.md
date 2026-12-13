@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 12/12/2026 21:28 UTC — 207 élément(s) sur 60 jours_
+_Mise à jour : 13/12/2026 20:48 UTC — 208 élément(s) sur 60 jours_
 
 ## UE
 
@@ -20,6 +20,7 @@ _Mise à jour : 12/12/2026 21:28 UTC — 207 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-13 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0291 DU 13 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/yaira5zid9ce11be11amby2r0jrgjn6rwr8v2bpe.html) |
 | 2026-12-12 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0290 DU 12 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/3nvxw27j9yxgpn1j5uxszd3uyzt7buiert21r4xf.html) |
 | 2026-12-11 | NIS 2 | Assemblée nationale - dossier loi Résilience (NIS 2) | [La page « Assemblée nationale - dossier loi Résilience (NIS 2) » a été modifiée](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731) |
 | 2026-12-11 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
@@ -119,6 +120,7 @@ _Mise à jour : 12/12/2026 21:28 UTC — 207 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-13 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Comprendre la directive NIS2, ses seuils et obligations en France - Linformatique.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxNR1RUQ0VncVpJNlhHOF9kbkljeVpuM1NxZTJ2ay0wTy02TlJEZmdZZWFSNHg2VHpwLVo3NWtOTUNTZ2wzS19VMjZOMmpOVWhhZzNSc1JBTjd6Uk40VS1lb2RqU0FUZWkxN3R3Q0NrbWRHNVhFV3JrWFVleU5penBFMlBBUVh4TjRGNkE?oc=5) |
 | 2026-12-12 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Députés et sénateurs ont trouvé un accord sur le texte NIS 2 - Clubic.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGZvTmNkVGk5OExrcnJ0dVZLRVd4YlFkaUUtUS1pLWRjNVI3OUkxbERYdlBvenIzZGVWMGE1bm03TzlSV3N4N0R6UVgwd2tzbUdqLUZweUdOa18xb3ZxRERxUGdaeVpERHViR3N4SjNuN0FTZjFMX0RUU3VVUW5LQ3hvTDEwTFItZThDOUxTaWZJNElD?oc=5) |
 | 2026-12-11 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Un accord trouvé sur la transposition de NIS 2 - L'Informaticien](https://news.google.com/rss/articles/CBMiswFBVV95cUxObXlWTldlNkc0VzBPZzU0cEdxdWdIcm1sSUlmdjdEa2pzcEN3d1NQRnY2TWRVd0dZWFJ6eG53SFB6YUVrbDhRRlNpdDMzVXNBdHVhaUxtd2tfbUxIMzhDLXkwWVhWT2NFUjlPTEFTa09ZOG1PNGFhNzYzT2l3a1IyR1M2Q3N0QnJyVE40WU0ycy1EN0ZySVJmWHRxUlpPTkdHOF8yUnFWNnFRY2tiSFdTQmFNTQ?oc=5) |
 | 2026-12-11 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2, REC et DORA : un accord de CMP ouvre la voie à la transposition des directives - ChannelNews](https://news.google.com/rss/articles/CBMitwFBVV95cUxObmZzdFJkWS01NEc4OHdHaTJ6N3Rqc1JJMmV6dGxjYV9mSDhMeklaQ254UlB2SlFGZTNIanhfd0o3LV9CTUx1Nl9qdnZ1NE1WdERUd3FBTTdUNDNDNkJqd1R4cUhoT2EwZHFmdVlLRk9RdnJqYUlTVWxIRGV5OXE1YkktaDM4b0pQamEwc2VlVTRQNjRtaHJVd3NjbS1sbUJxN3JadTNqejlMSTRYTE14SXpZeWQtUlU?oc=5) |
@@ -221,7 +223,6 @@ _Mise à jour : 12/12/2026 21:28 UTC — 207 élément(s) sur 60 jours_
 | 2026-10-20 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Conformité NIS2 : Exigences, Délais et LogTotal - SOC Prime](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhzWDVnOHNVa0VhcUhCNEt6eC1WeXc4bXQwVktXS2ZQMkZRRTJEZzNDV1J1T1hEcW82OGV3RUJ2aHNJY0dKVmFSSDl1bnV3NTdlaXYwdE5tN2VOVDRqWmo2ZGw5b0luZTI4bGRZU2RFa2Q3SFhkVWs4RFhyTmF0SE5iNU15U3hXbndKT2I4T2k?oc=5) |
 | 2026-10-19 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Directive européenne NIS2 : Sécurité des Réseaux et des systèmes d’Information (SRI2) - https://www.republikgroup.com/](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdW5fcE9fcFNhemcwUW5BMlNZM0x4RGVscGhWTk51ZHVud3JRTS1UTkRZOE9yN3lqbC1zTUdIV2VoU3NKQ3dwQXNfdlZmS1VlaGdhRkFqQVhvQXhzOTZ6M19jOWM5S2VQTjl6R3AxLWZlbkhqb3BJUTJLMlZQc3hhNTVCVHJzWllGUjRrSU9TbUQ2SHVWVFNEeXFNdUlfMkwxYXNubkE5Rnh1ck1aYnpMeEtBdGFCa25tZWZRY3JLamhpbHZ6WWQtWHhDTHJqcnNjS0N6Z2hFWVo2R3VObWRMVmJsMnExX0M5blFBd3J2OA?oc=5) |
 | 2026-10-16 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Malgré des cyber attaques en série, les députés ne trouvent pas le temps de voter la loi NIS2 pour protéger la France - Atlantico](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQemxvM1k3X0U5X0duM1FUVzNxYVhBZmEtQURyUWZocmk5cXhyWlNfS0lZR3p2WlF1bHh1WXJOaUxPQmtNZXVEcHk4bzZpZEYwNC01SlM5TXR1SGdmY0pUVHlvSEZOVk9nb2ZlTU9pX2h0RGRSZGNPXzNEbVA5Qjd3dHdNRGc4N241a1dHRUd3QVJnem5XSHRHTFNyRklYdlJZWllxSmRBOG16S3VSSVpkbldJSmdxZmlDTjA3cmx0eXJ4a1VCcDNYQUhGSWZ6X3BxMXdUTE9QWUFaWXBTOUNTMmQ4QVJtNFB3TUtBa2FueC1QdWFveFA2VXB3MzN6cnFMZ3N5amZ5Yk56elZ6bVdLejRLV0NkSjFoZ2g3bEZGN0N2bkRPZmdjWllvRlpOUE5oa0swOFFKWnd1WV9MR0g5UlNnOXA0YUVubk1QSlFOZkNaWnpKNjd0QVl6cWNqZHlLR3hsa1NKMVFLM1AwcjNsYXpudTRMc2c2?oc=5) |
-| 2026-10-14 | Agroalimentaire | Presse - NIS 2 agroalimentaire (Google Actualités) | [Plusieurs supermarchés victimes d'une cyberattaque contre leurs systèmes de réfrigération, des millions perdus en denrées alimentaires - La Crème Du Gaming](https://news.google.com/rss/articles/CBMikwJBVV95cUxOVUFBR3JCN1g4Y1ZrVUxnRjZfdTE0Njh6TGhiV3phRHd4S25tTkQzMVpDX0pSU0tCWTZKZWFjRDQtSWw1cTR3cjdpMEVNdHAyRzdtZ3AwdXUyWGo0dEt4aFI1TkR5dHFRTEowU1JvVHByRHMzbm13UFBrd1VVV1pzdFJZMHB1cy1uWmxwMUdlUUdYUWJudlh1TmMtYlE4eTN1dlhQVy1tdjFkaUlzQ1g1Wk1oV0lIYVZ3eDVRaWcxQjZ2SEJid21QOENXM2dWdk9TTUk2WjY0UE00U1RsZGFtR0NrSDRONWtfRHZfVUswcm1WTzV2SlhMbmxDZEVIVXJGUTBBVmlmMjdDcVd0aWxBcXN2WQ?oc=5) |
 
 ## Sources surveillées (13)
 
