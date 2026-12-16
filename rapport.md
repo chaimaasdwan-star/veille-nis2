@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 16/12/2026 01:50 UTC — 227 élément(s) sur 60 jours_
+_Mise à jour : 16/12/2026 16:38 UTC — 234 élément(s) sur 60 jours_
 
 ## UE
 
@@ -20,10 +20,10 @@ _Mise à jour : 16/12/2026 01:50 UTC — 227 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-16 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
 | 2026-12-16 | NIS 2 | Assemblée nationale - dossier loi Résilience (NIS 2) | [La page « Assemblée nationale - dossier loi Résilience (NIS 2) » a été modifiée](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731) |
 | 2026-12-16 | NIS 2, Agroalimentaire | ANSSI - MesServicesCyber NIS 2 | [La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée](https://messervices.cyber.gouv.fr/nis2/) |
 | 2026-12-16 | NIS 2, Agroalimentaire | ANSSI - MonEspaceNIS2 | [La page « ANSSI - MonEspaceNIS2 » a été modifiée](https://monespacenis2.cyber.gouv.fr/) |
-| 2026-12-16 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
 | 2026-12-16 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0293 DU 16 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/cuizlj7d7nxrk68dj8tmlbxhxr4dt8uvoiodh7k3.html) |
 | 2026-12-15 | NIS 2 | Assemblée nationale - dossier loi Résilience (NIS 2) | [La page « Assemblée nationale - dossier loi Résilience (NIS 2) » a été modifiée](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731) |
 | 2026-12-15 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
@@ -127,6 +127,13 @@ _Mise à jour : 16/12/2026 01:50 UTC — 227 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-16 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 : la France adopte enfin son texte, mais en a-t-elle les moyens ? - InformatiqueNews](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHZNZXpTNGVVc05LU2hvQXgwSms3OHJFSGRSUW1jVkZEajBGdFNIUDhMMmp0V0R6d1ROT3FDVThoSjZOaDVCai02Q3NqRmZMWEF2bTc1YjlnRmx0LVRzdUt3SUZpYnl1VS1XalMxZ2JDYmRSZGdDZFpBWU10dkY1VHNsZEgtMGpWZWhNZXFn?oc=5) |
+| 2026-12-16 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Cybersécurité à Strasbourg, la Région Grand Est et le CLUSIR face à la loi NIS 2 - StrasInfo.fr](https://news.google.com/rss/articles/CBMihgFBVV95cUxORHY3c2NWdEpOTHItcUh6Slo0ZVdObVNNSzB2eTVWVS1NSmlONjVZTnY1T2ZQWlUyelNhcHpwRVpFWkM5VWtYVWo0cHJrUHFLRUNrOWY2TnVaQjZQOUhhVVJzMFZwc1MyOTJIdjJkNndhV1ZfQ05NR0JoV1ZDZjlrNGNEeUZOdw?oc=5) |
+| 2026-12-16 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Adoption de NIS 2 en France : loi votée le 15 décembre 2026, qui est concerné et ce qui change pour chaque structure - dpo partage](https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZRGgzb1cyWU9vLXh1akpJc3BZM096S2w3M1JSRE5FczliTkdVSi1sUmN3RlZ1dXJ0YXBJS3NUNHNSWmRGVDVicHlsNnpoUi1VU0VhdnZzZExXb2xKSHAzd0dhc25XRXZWNU0tZXU0NnYtWDVHdTVPSw?oc=5) |
+| 2026-12-16 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations - IT-Connect](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3Z0UxTnhwNlRmVVdfOXB4QWRLcTNNWERQWjN5R0ZsdTQ1QWltZHVhRHVYQTVWM0lyZlRuLTdreUZpMkV6N1kzVTZ5TGQtVmFEUTlRMkstaUUtejA4Ql9tUE00UXlPUQ?oc=5) |
+| 2026-12-16 | NIS 2 | Presse - NIS 2 agroalimentaire (Google Actualités) | [NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité - Le Monde Informatique](https://news.google.com/rss/articles/CBMitgFBVV95cUxPaXA5VEJXdGFKZktEZ0x2NDB5YlM0ZU9WZ0ZQUEtwUWxId0xGcEZIaUhRYlUzTkxsN1V4QnJDMzN2SmI0elZmcmMtWW9UNTJCLTFuUnRGWFVwNGJLWTRPNVhJYzk2ZFk3Z1ZTQkp4TThqYjJ2SDBUQkhubXRfUkJZUDJaOUJ3T1Y5NmpSYUtNSWJnVFdWSnFWUUd2QkxqN2NoYW9kcldhdDR3anZ3Sk5YRGpCdUhpUQ?oc=5) |
+| 2026-12-16 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Cybersécurité : les entreprises auront 24 heures pour signaler un incident grave - Juriguide](https://news.google.com/rss/articles/CBMilAFBVV95cUxONlFOVmpSaWplSzlRaUNMaHhXaEFyREdLcFlJbUdVM1JQT3p1bTB5VVk1N3liR3ZQcTRseWVhSjFQeHV1OUE3ZmJXbi1SSmlHV19uSFFmUlJUdVliWHBmeVlXOVRVZEJ1WGowRHd3WnV0NWVnQjkzV2tTYkx3RTlMVGEzUEt5OHpGSFZ3NGJGVHhnd3Ew?oc=5) |
+| 2026-12-16 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Nis2: quand une cyberattaque se transforme en bataille juridique - Paperjam](https://news.google.com/rss/articles/CBMilgFBVV95cUxObmZlaEFhY041V19IaS1qYTVBX1Y4VDBGYUVZYUdRQWd1bXBTbF82czJvZmhtUEhhZE9iYjVvcHJac0RoMDBJLXp3d2k5SVdRM0lmTlE3V2xtOC1XTUZyd05GZ1NnSWNLX0FYaHNNRHJTVnBwdFNRcXVfWmhtRE51NnJ5RWJhZzJlRE10TmRBdldpNUlzNkE?oc=5) |
 | 2026-12-15 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Cybersécurité : le Sénat adopte définitivement la loi Résilience, les décrets restent attendus - Politique Matin](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0tBSXZDLUxoQmFFZDN0Z1R0NEE1SFVIOGQzLUp3ekhhYU1jUHlzNzg2dFNLT3RsM3hlTkpWSGYyeVN1cDJMd2xuZktRTWdWS0h6bnRHQzMxR0JPQ0lKNVZfdDlpLXB4RmpTdDdGdGg0ZGh6T1FILS1NVTY2LU9Zdm5rRVdDOU1TRmFCdkdhdHg3eDNxalFoYzFBMA?oc=5) |
 | 2026-12-15 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Le Parlement adopte définitivement le projet de loi sur la cybersécurité - Génération NT](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMm0tbkpyeEZCemxhN1BwTFFyaUFDWDFhVnVXdFdMcHJuaHg4aDFsUG1ub25JZTdCdllDMXdFdWRQUFhrN3JkVlJ5MktuMUhXQW5ibHBtWnZWd19mOG0wWGRJZXRjVjJHWEl5amhvV0dTSDA5dnRUWnhFWXJxek9VTFpnSXRnVnFTckU5UVdCbjRTWjFf0gGaAUFVX3lxTE9CaVJ3TUhjd050UEczNGFHTW53RmxCbzVNM0pjVXhsRkxSTlNsX0VCNWctTVFnN0lSM0lSR0VqTk5Pc0ZIR2owZU1TaVlDc1RyOHgxZG5BZmNXT2lyZ2dORXYxNzhOUGxDbFZKbmVJMy1oSnZNQWlabTZDZS1TZ2FlcTEyVDEtc1VkbkZLaFVHdTRkUzNqZk91eHc?oc=5) |
 | 2026-12-15 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 : la Bretagne passe en mode tournée - Solutions-Numeriques](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZHM5WThtakdEcy1UQ1FUakNJUHVoMnZxbTBRODgyLUl0cVlrQmpYWTFUc0hlZ3V0SjdJRlh5YkRxbUs0aE82amJxWEZna0F6WFpOLUU3RWYwMXBaMVpKNE84SjBFYm4ya3l2UkNseDVoQ2hpc2NEWHdwRVNkVGtCX180Yw?oc=5) |
