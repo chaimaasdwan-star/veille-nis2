@@ -30,16 +30,6 @@
    "date": "2026-10-21T10:41:10+00:00",
    "type": "article"
   },
-  "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQemxvM1k3X0U5X0duM1FUVzNxYVhBZmEtQURyUWZocmk5cXhyWlNfS0lZR3p2WlF1bHh1WXJOaUxPQmtNZXVEcHk4bzZpZEYwNC01SlM5TXR1SGdmY0pUVHlvSEZOVk9nb2ZlTU9pX2h0RGRSZGNPXzNEbVA5Qjd3dHdNRGc4N241a1dHRUd3QVJnem5XSHRHTFNyRklYdlJZWllxSmRBOG16S3VSSVpkbldJSmdxZmlDTjA3cmx0eXJ4a1VCcDNYQUhGSWZ6X3BxMXdUTE9QWUFaWXBTOUNTMmQ4QVJtNFB3TUtBa2FueC1QdWFveFA2VXB3MzN6cnFMZ3N5amZ5Yk56elZ6bVdLejRLV0NkSjFoZ2g3bEZGN0N2bkRPZmdjWllvRlpOUE5oa0swOFFKWnd1WV9MR0g5UlNnOXA0YUVubk1QSlFOZkNaWnpKNjd0QVl6cWNqZHlLR3hsa1NKMVFLM1AwcjNsYXpudTRMc2c2?oc=5": {
-   "titre": "Malgré des cyber attaques en série, les députés ne trouvent pas le temps de voter la loi NIS2 pour protéger la France - Atlantico",
-   "source": "Presse - NIS 2 (Google Actualités)",
-   "pays": "Presse",
-   "themes": [
-    "NIS 2"
-   ],
-   "date": "2026-10-16T07:00:00+00:00",
-   "type": "article"
-  },
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcllEbU4yUjRVTFF0bjRER2F6UWQ0Z05tTDVVSXdvOHVWTkZXWnZ1TVhwNFRQY2NBbHN3N1VuNjVWX1lzb0p6eFdWc1FCa0l4UzRYNjhvczM2R1htcEtlN1lFMXUwRVJCa2FHOWJPOGRPcE81YllETlVvZzUxdHY3bEh2QVJqekMycUZ3OWk3SWVhbEZZRF96WmdqS1hKamxYTkItUlQtTC1SUkkyck1rOVkwbzZ1anZWXzlfT0dYazc4V3p4c2tXa3hwcw?oc=5": {
    "titre": "Cyberattaques, IA, NIS2 : les rendez-vous à ne pas manquer à Cloud & Cyber Security Expo Paris 2026 - Solutions-Numeriques",
    "source": "Presse - NIS 2 (Google Actualités)",
@@ -2200,95 +2190,261 @@
    ],
    "date": "2026-12-15T00:12:34+00:00",
    "type": "article"
+  },
+  "https://cyber.gouv.fr/actualites/#2026-12-16": {
+   "titre": "La page « ANSSI - actualités » a été modifiée",
+   "lien": "https://cyber.gouv.fr/actualites/",
+   "source": "ANSSI - actualités",
+   "pays": "France",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-16T01:50:19.013143+00:00",
+   "type": "page modifiée"
+  },
+  "https://monespacenis2.cyber.gouv.fr/#2026-12-16": {
+   "titre": "La page « ANSSI - MonEspaceNIS2 » a été modifiée",
+   "lien": "https://monespacenis2.cyber.gouv.fr/",
+   "source": "ANSSI - MonEspaceNIS2",
+   "pays": "France",
+   "themes": [
+    "NIS 2",
+    "Agroalimentaire"
+   ],
+   "date": "2026-12-16T01:50:21.436286+00:00",
+   "type": "page modifiée"
+  },
+  "https://messervices.cyber.gouv.fr/nis2/#2026-12-16": {
+   "titre": "La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée",
+   "lien": "https://messervices.cyber.gouv.fr/nis2/",
+   "source": "ANSSI - MesServicesCyber NIS 2",
+   "pays": "France",
+   "themes": [
+    "NIS 2",
+    "Agroalimentaire"
+   ],
+   "date": "2026-12-16T01:50:22.449075+00:00",
+   "type": "page modifiée"
+  },
+  "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731#2026-12-16": {
+   "titre": "La page « Assemblée nationale - dossier loi Résilience (NIS 2) » a été modifiée",
+   "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731",
+   "source": "Assemblée nationale - dossier loi Résilience (NIS 2)",
+   "pays": "France",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-16T01:50:23.553157+00:00",
+   "type": "page modifiée"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdDRTUHlrdUJkRXp2QzQ5Mi1MNDFjZmFxUVRzdzhjank2aVk5WXRva09nODl4X1lQeFN4QnhLQ0pVb2R1T2Vibk9hLTc2cDcwaFlnOTJkZ1h4TjZCMkU1MFhaWDVqY3A4SnZldW90RndNY3o5bU9XcFFQeDRyakF3cWtuMDZacnc?oc=5": {
+   "titre": "NIS 2 enfin adopté : ce qui s’applique immédiatement et le reste - ITforBusiness.fr",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T15:44:25+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3VGUDN2TU5SMlEycXpoOG5EWE5IYndqY3FxQU4zaGFOWHVJNFJJbmU1SmF4UnltWGg4NmI0WjJoa0lZckJDR0hFNXczNjBOR3VibkhwZnJ0MW9rUlJCQnN5SXRpYlhkQ3hQVzZmcFNaYTNiRzlRMW5IdkY1U1I0OGpTT3JiWXZTN3N3bnUyU3BVZmJTWVBHcG1xVGcxRlNlWElBMThuako1UFEwa3hKNnROSi01QQ?oc=5": {
+   "titre": "NIS2 : la loi Résilience définitivement adoptée, 15 000 organisations concernées - Solutions-Numeriques",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T17:14:38+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnR4Z1FwX05TbFRoUFl3QXNyVnNjc3I2SFhhRXhiTUtuR2k0VFNyekhTZkxDMXg4MEw0bzVLclg5SWR0aWpyMGpaSFhQNXg5WHFrM2NCQ2RjWEE1RDFLZmtpb1MteVpadC14MGVRWnZvQlVJaFFGcUFxWDdrSjJONkdpWUxFeFZmRXNsUkRlYm1UQzRJWVc5UElPRzdKU2VseFFTcHAycFhNYzBfN3BDY0lLLUIyU2MwLUNv?oc=5": {
+   "titre": "[MàJ] Cybersécurité (NIS2) : le projet de loi Résilience définitivement adopté au Parlement - Next.ink",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T16:45:00+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmo3VUx3OEJneFJHVmJXd0UzOUlJTjNpNFVCckgyTE00cnk5dDJ3UkZocmNJTDFzWHhYcElQcjJ5SUlSYjNGRzVCRjdWckNvbHZlRWhMaC12VUROR1F3YzBwLUFTQXExQTkzS2dUT2YtLVY2QU5GMjY4STR3YTBIZXpSN3ptNnYwRVdvX240RlpNVUxEV19JQ2JVU3M3bWNNd1E2amRFeUZ3WVBPYS1ObA?oc=5": {
+   "titre": "NIS2 : après 789 jours de retard, la France adopte enfin sa loi sur la cybersécurité - Cyberattaque.org",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T14:39:11+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkt5QkxndXloYVlQZlBBWXh0aUlGWUVfSS13YUtKdXZycWkta2FpNGNaTkc0cHFIZmQ3LTlETGo4OTFZdGFFcGdfQ1JOYjFEbkc1cDZSdEIwcTRJelNEdGNvU3M5MGFsVnVnMnRROHZLYVM0RmZGcmxhdnRfMlZUaGNTaC1hcFUtTHl2ZWRYZk1VcFVEVDhnOHptMXBkcUJVR3JiWDJReHpsMWNJ0gGyAUFVX3lxTFBkNHdUa1R1RlNxMTdLSndrQk44bEd4emplOTdBdkVOUXFuYWpLOWtNTks4S2VmaWtkUE5OMjRxWlVkNVlGX19wT1lnekEycUZPcEVTYVlUR1NNLUdPVzEzVkhzOVFvYkxxbHpNVkphTlRXY3ZaWTlIVi00Q19vUlBCOXZBTkY2dTJwM05KZTh1eEFDcTBKNV9iSjZKSE9HN0JiVnpHVHBPVFNWTkFaM1ZBMlE?oc=5": {
+   "titre": "Cybersécurité : le Parlement adopte la transposition de NIS 2 - Silicon.fr",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T16:19:43+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kY1NNcFpOVG1Nay1OSVY3MmlTWnFUWnNQTU9SZlczdDRYc21Lc1NYWFVuRm9pZHlUS040V0VlODFOdEFzWktjellHZ2Y5U2FyaVBIWV9scVYyZXRYUE1uSEE1d3k3c2xTY3hyLVI5MjRFVFZwUlp5cC1EWQ?oc=5": {
+   "titre": "NIS2 et fuites de données : ce que change le texte - Zataz",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T15:00:11+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZHM5WThtakdEcy1UQ1FUakNJUHVoMnZxbTBRODgyLUl0cVlrQmpYWTFUc0hlZ3V0SjdJRlh5YkRxbUs0aE82amJxWEZna0F6WFpOLUU3RWYwMXBaMVpKNE84SjBFYm4ya3l2UkNseDVoQ2hpc2NEWHdwRVNkVGtCX180Yw?oc=5": {
+   "titre": "NIS2 : la Bretagne passe en mode tournée - Solutions-Numeriques",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T17:27:00+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXp0M3g1dW5qMGJiblFpZUZoZk1vRlVaRk1RblNXR1lfdDFmeVp5V21vcXNBeXg4QUdYM25JOVBneUNweVBKUThCSGpyeS1zWnR3OUt0R1FzamZGX3lMMWZ0VFlmcXJLcExVSTh6RktxS2swRGdKTU5ISlZGRWlxSDNsbGp1TUI5ZXkwSHRQcm95Q1ItZDhJUHlQblkzWXd5?oc=5": {
+   "titre": "NIS2 : trois mois pour corriger les manquements des administrations à la cybersécurité - Juriguide",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T09:36:43+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0tBSXZDLUxoQmFFZDN0Z1R0NEE1SFVIOGQzLUp3ekhhYU1jUHlzNzg2dFNLT3RsM3hlTkpWSGYyeVN1cDJMd2xuZktRTWdWS0h6bnRHQzMxR0JPQ0lKNVZfdDlpLXB4RmpTdDdGdGg0ZGh6T1FILS1NVTY2LU9Zdm5rRVdDOU1TRmFCdkdhdHg3eDNxalFoYzFBMA?oc=5": {
+   "titre": "Cybersécurité : le Sénat adopte définitivement la loi Résilience, les décrets restent attendus - Politique Matin",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T23:52:13+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMm0tbkpyeEZCemxhN1BwTFFyaUFDWDFhVnVXdFdMcHJuaHg4aDFsUG1ub25JZTdCdllDMXdFdWRQUFhrN3JkVlJ5MktuMUhXQW5ibHBtWnZWd19mOG0wWGRJZXRjVjJHWEl5amhvV0dTSDA5dnRUWnhFWXJxek9VTFpnSXRnVnFTckU5UVdCbjRTWjFf0gGaAUFVX3lxTE9CaVJ3TUhjd050UEczNGFHTW53RmxCbzVNM0pjVXhsRkxSTlNsX0VCNWctTVFnN0lSM0lSR0VqTk5Pc0ZIR2owZU1TaVlDc1RyOHgxZG5BZmNXT2lyZ2dORXYxNzhOUGxDbFZKbmVJMy1oSnZNQWlabTZDZS1TZ2FlcTEyVDEtc1VkbkZLaFVHdTRkUzNqZk91eHc?oc=5": {
+   "titre": "Le Parlement adopte définitivement le projet de loi sur la cybersécurité - Génération NT",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T19:10:01+00:00",
+   "type": "article"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFAzcnI2OUltQUxmY3Ryb051dGQwb0VVakVGUzlYTG5RRnE3VXdhdnczUldmeU1hYTFqdm8tbDktdUNCSmxjZEJ4OE1LWTU0OTBmb3FmdmU1UlhsNDVDRk1nQUdWUVM5d241bUJNQ1NkMXhGbHRWNHpKdUd2OV9fRFQ0TGhuR0dmTE9ZZElQNmw2bm1xS0dScWpWZldFVmdWTG8wS0JvVzdKdHYxMHZVdThR?oc=5": {
+   "titre": "Loi cybersécurité : 18 000 entreprises et collectivités devront s’enregistrer à l’Anssi - Stéphane Larue News",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-15T16:04:13+00:00",
+   "type": "article"
+  },
+  "https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/cuizlj7d7nxrk68dj8tmlbxhxr4dt8uvoiodh7k3.html": {
+   "titre": "[LEGIFRANCE] JORF No 0293 DU 16 DECEMBRE 2026",
+   "source": "Journal officiel - sommaire quotidien",
+   "pays": "France",
+   "themes": [
+    "Agroalimentaire"
+   ],
+   "date": "2026-12-16T00:43:46+00:00",
+   "type": "article"
   }
  },
  "pages": {
   "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive": "e8f7c508d2f9bba3e56d6c40994a1921ae89cfec3919ad7f7653fe6a770141c0",
   "https://www.enisa.europa.eu/news": "2b3b334fc2d3edfa253188ece451988d2c06964fb28e47a45920203666b0d19c",
   "https://cyber.gouv.fr/la-directive-nis-2": "5970b51542a22fe137401939eff9c0fc0d42704f2bca9f248b0542e1436eb3a5",
-  "https://monespacenis2.cyber.gouv.fr/": "f3344fd0a6318aab5eb399afc4c374aea958c8cb163d34ecf4635472185f9257",
-  "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731": "d514b97dfb00e0e7cb06e12f48904677cc9b4e83e4c63cee7411302833eeb725",
-  "https://cyber.gouv.fr/actualites/": "2a2e520d0438f907b3861ef11d53ef79571f45603ca36c36e776f481c166bf68",
-  "https://messervices.cyber.gouv.fr/nis2/": "f3344fd0a6318aab5eb399afc4c374aea958c8cb163d34ecf4635472185f9257"
+  "https://monespacenis2.cyber.gouv.fr/": "a6024902c76f7635408722c4f1e370ed19b267ca25e0e724d7c6d5bac06e2e04",
+  "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731": "378360d825329fa2e5fdf53201c1de63ba8c320ec72981b6f45fe5be4a115653",
+  "https://cyber.gouv.fr/actualites/": "01e95e3c87436a36fc31dc977b280481fddc844cf1d512536ac34510212ce251",
+  "https://messervices.cyber.gouv.fr/nis2/": "a6024902c76f7635408722c4f1e370ed19b267ca25e0e724d7c6d5bac06e2e04"
  },
  "statut": {
   "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive": {
    "depuis": "2026-11-02T13:32:36.518909+00:00",
    "dernier_changement": "2026-12-11T22:46:54.928567+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:27.891529+00:00"
+   "derniere_verif": "2026-12-16T01:50:16.174333+00:00"
   },
   "https://www.enisa.europa.eu/news": {
    "depuis": "2026-11-02T13:32:36.850106+00:00",
    "dernier_changement": "2026-12-07T18:15:53.511140+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:28.016476+00:00"
+   "derniere_verif": "2026-12-16T01:50:16.468869+00:00"
   },
   "https://cert.cyber.gouv.fr/feed/": {
    "depuis": "2026-11-02T13:32:37.138087+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:28.095814+00:00"
+   "derniere_verif": "2026-12-16T01:50:16.624217+00:00"
   },
   "https://www.service-public.gouv.fr/abonnements/rss/actu-actu-pro.rss": {
    "depuis": "2026-11-02T13:32:38.519383+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:29.940033+00:00"
+   "derniere_verif": "2026-12-16T01:50:18.204148+00:00"
   },
   "https://cyber.gouv.fr/actualites/": {
    "depuis": "2026-11-02T13:32:39.273270+00:00",
-   "dernier_changement": "2026-12-15T00:17:30.676542+00:00",
+   "dernier_changement": "2026-12-16T01:50:19.013125+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:30.676542+00:00"
+   "derniere_verif": "2026-12-16T01:50:19.013125+00:00"
   },
   "https://cyber.gouv.fr/la-directive-nis-2": {
    "depuis": "2026-11-02T13:32:40.165751+00:00",
    "dernier_changement": "2026-12-11T22:46:58.369276+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:31.377806+00:00"
+   "derniere_verif": "2026-12-16T01:50:19.721195+00:00"
   },
   "https://monespacenis2.cyber.gouv.fr/": {
    "depuis": "2026-11-02T13:32:41.777185+00:00",
-   "dernier_changement": "2026-12-01T08:08:50.816317+00:00",
+   "dernier_changement": "2026-12-16T01:50:21.436268+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:33.029877+00:00"
+   "derniere_verif": "2026-12-16T01:50:21.436268+00:00"
   },
   "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731": {
    "depuis": "2026-11-02T13:32:42.343778+00:00",
-   "dernier_changement": "2026-12-15T00:17:35.374226+00:00",
+   "dernier_changement": "2026-12-16T01:50:23.553139+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:35.374226+00:00"
+   "derniere_verif": "2026-12-16T01:50:23.553139+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:42.896607+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:35.928022+00:00"
+   "derniere_verif": "2026-12-16T01:50:24.051429+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2+agroalimentaire&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:43.181826+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:36.194995+00:00"
+   "derniere_verif": "2026-12-16T01:50:24.387446+00:00"
   },
   "https://kill-the-newsletter.com/feeds/xsvkrhjdxrg6xayccm5zncq5ha0naayexxddpzbl.xml": {
    "depuis": "2026-11-02T13:32:43.605091+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:36.636086+00:00"
+   "derniere_verif": "2026-12-16T01:50:24.956407+00:00"
   },
   "https://messervices.cyber.gouv.fr/nis2/": {
    "depuis": "2026-11-02T17:28:55.527890+00:00",
-   "dernier_changement": "2026-12-01T08:08:51.919486+00:00",
+   "dernier_changement": "2026-12-16T01:50:22.449056+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:34.076522+00:00"
+   "derniere_verif": "2026-12-16T01:50:22.449056+00:00"
   },
   "https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth.xml": {
    "depuis": "2026-11-02T17:39:12.129449+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-15T00:17:37.641316+00:00"
+   "derniere_verif": "2026-12-16T01:50:26.088774+00:00"
   }
  }
 }
