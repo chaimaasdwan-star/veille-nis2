@@ -1,10 +1,11 @@
 # Veille NIS 2
-_Mise à jour : 18/12/2026 11:54 UTC — 254 élément(s) sur 60 jours_
+_Mise à jour : 19/12/2026 11:24 UTC — 257 élément(s) sur 60 jours_
 
 ## UE
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-19 | (à vérifier) | ENISA - actualités | [La page « ENISA - actualités » a été modifiée](https://www.enisa.europa.eu/news) |
 | 2026-12-18 | (à vérifier) | ENISA - actualités | [La page « ENISA - actualités » a été modifiée](https://www.enisa.europa.eu/news) |
 | 2026-12-11 | NIS 2 | Commission européenne - page NIS 2 | [La page « Commission européenne - page NIS 2 » a été modifiée](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) |
 | 2026-12-07 | (à vérifier) | ENISA - actualités | [La page « ENISA - actualités » a été modifiée](https://www.enisa.europa.eu/news) |
@@ -21,6 +22,9 @@ _Mise à jour : 18/12/2026 11:54 UTC — 254 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-19 | NIS 2, Agroalimentaire | ANSSI - MesServicesCyber NIS 2 | [La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée](https://messervices.cyber.gouv.fr/nis2/) |
+| 2026-12-19 | NIS 2, Agroalimentaire | ANSSI - MonEspaceNIS2 | [La page « ANSSI - MonEspaceNIS2 » a été modifiée](https://monespacenis2.cyber.gouv.fr/) |
+| 2026-12-19 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0296 DU 19 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/dkq9r1yf8pkbkzb84b2wj4439ec2yqer4xh85q3g.html) |
 | 2026-12-18 | NIS 2, Agroalimentaire | ANSSI - MesServicesCyber NIS 2 | [La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée](https://messervices.cyber.gouv.fr/nis2/) |
 | 2026-12-18 | NIS 2, Agroalimentaire | ANSSI - MonEspaceNIS2 | [La page « ANSSI - MonEspaceNIS2 » a été modifiée](https://monespacenis2.cyber.gouv.fr/) |
 | 2026-12-18 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
@@ -268,7 +272,6 @@ _Mise à jour : 18/12/2026 11:54 UTC — 254 élément(s) sur 60 jours_
 | 2026-10-21 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Cybersécurité : La France renvoyée devant la CJUE pour la directive NIS2 - Presse Agence](https://news.google.com/rss/articles/CBMimgFBVV95cUxPR0U5akE4Y3Y0YWFXUVl1ZmFyQmZIWVBDS2VyQjJEWGsyTlZxNXRIcm1GdHhDa3ZwVW54ZHRSN3J4dXJackdVajRGWHN2bHA3RjM0VnI1dkMyRks3TkdfekZHc1hXR1R0SjR1bFg2bzhrbHNuNE9WdjE3dHBjbzBjU24yVnIyRnNNTDlPUjU4dDRVZDNMQ0lMOE1B?oc=5) |
 | 2026-10-21 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Cybersécurité, avec NIS2 la responsabilité remonte aux instances dirigeantes : Mexedia face au nouveau cadre européen - Zonebourse](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOEg5cjNjeC1zTXU4SmZKZU1VckFjVzJQWDdpX2JwYnhJV2VNSUdSTkZNZmFlY0RLd2lIX1NWbFRZVDFpWkZrY29JcHY3OU9WOHFudEplVFBRWGR1MklObjVHcVhvUXlfcTdxZlRXdjBkNmNvRTVfa1RxcmJxQTJMMGl2dXIyaXdkdjZ6TzJsb1RaX0JzVjRjSm1nWFpvSTR4cFBSWjhUVUVJM2dqTFRHdW01Ty1BdDlEbGl4bXlweEVTZVV0cFRXa1RpNS1zMEJkX1liLXFSVXEwM09tMHVlQTQ4YkJhYU83bDI5YjFiZw?oc=5) |
 | 2026-10-21 | NIS 2 | Presse - NIS 2 (Google Actualités) | [AWS GuardDuty : 15 000 Entreprises Visées par NIS2 [2026] - shattered.io](https://news.google.com/rss/articles/CBMiekFVX3lxTFBDUG00YVplZlZqblp3NHNhTHR0YmJFR2Y0eHppNGFNRmdTQmJ3empXdGx0ODhqTlFMVWROeTEyYmFTTlM3c0UybUFHYUZxMGVCUmZQblBDa3AzWHhTVHlFdWNaRTNkWG1DcXo1SVJpRWctMmFmdVBoMjFB?oc=5) |
-| 2026-10-20 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Conformité NIS2 : Exigences, Délais et LogTotal - SOC Prime](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDhzWDVnOHNVa0VhcUhCNEt6eC1WeXc4bXQwVktXS2ZQMkZRRTJEZzNDV1J1T1hEcW82OGV3RUJ2aHNJY0dKVmFSSDl1bnV3NTdlaXYwdE5tN2VOVDRqWmo2ZGw5b0luZTI4bGRZU2RFa2Q3SFhkVWs4RFhyTmF0SE5iNU15U3hXbndKT2I4T2k?oc=5) |
 
 ## Sources surveillées (13)
 
