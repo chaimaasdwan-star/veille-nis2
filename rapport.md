@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 23/12/2026 13:00 UTC — 268 élément(s) sur 60 jours_
+_Mise à jour : 24/12/2026 13:08 UTC — 275 élément(s) sur 60 jours_
 
 ## UE
 
@@ -22,6 +22,12 @@ _Mise à jour : 23/12/2026 13:00 UTC — 268 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-24 | NIS 2 | Assemblée nationale - dossier loi Résilience (NIS 2) | [La page « Assemblée nationale - dossier loi Résilience (NIS 2) » a été modifiée](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731) |
+| 2026-12-24 | NIS 2, Agroalimentaire | ANSSI - MesServicesCyber NIS 2 | [La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée](https://messervices.cyber.gouv.fr/nis2/) |
+| 2026-12-24 | NIS 2, Agroalimentaire | ANSSI - MonEspaceNIS2 | [La page « ANSSI - MonEspaceNIS2 » a été modifiée](https://monespacenis2.cyber.gouv.fr/) |
+| 2026-12-24 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
+| 2026-12-24 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
+| 2026-12-24 | NIS 2, Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0300 DU 24 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/umgpndpqmisbn550e02aj23iyosfmbgu83g227sg.html) |
 | 2026-12-23 | NIS 2, Agroalimentaire | ANSSI - MesServicesCyber NIS 2 | [La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée](https://messervices.cyber.gouv.fr/nis2/) |
 | 2026-12-23 | NIS 2, Agroalimentaire | ANSSI - MonEspaceNIS2 | [La page « ANSSI - MonEspaceNIS2 » a été modifiée](https://monespacenis2.cyber.gouv.fr/) |
 | 2026-12-23 | (à vérifier) | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
@@ -205,6 +211,7 @@ _Mise à jour : 23/12/2026 13:00 UTC — 268 élément(s) sur 60 jours_
 | 2026-12-04 | NIS 2 | Presse - NIS 2 (Google Actualités) | [La Commission européenne cherche une solution juridique pour tester de manière coordonnée la cybersécurité dans le secteur alimentaire - Informat.ro](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWlpoMzZKbkFCQ3VLaHdsckdyT3FPWW5jSno3SFJ5S0FYR3A4RVZ0YmRkd29XbC1VTlpNY2R1RjE2azJ3U3U1U2ZkUGhoam8zZWkyMVBlVzFxeWxYbzBCbGNwQWp6TjR3elRsNTJfRFdBWjBzcnZMY09zNk15eFZGbnVDMkZXV0UtcWFCWWVMSzN0WlFaNTBVb2stVmNDQ25GR0cxN29XeWlTT1g4eFpVWm1fNF9YYkVpSUtiX0g2TUR6bktsZzVHQ3lXTzJKVmhOaDhGc0tiTjE4M3ROckpHVjlEZ0QzaklGcDdCQmdyVEhjWUVYcmd6REhwUQ?oc=5) |
 | 2026-12-01 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Pourquoi NIS2 pourrait ouvrir de nouvelles perspectives au cloud de Free Pro - Freenews](https://news.google.com/rss/articles/CBMif0FVX3lxTFB6V2o4U2p0X1Z0VGNRRkJXV0hGUlNYcmgwTGVDakhxMk5kVkdNU3BuNGt1Y2pmODdjd2dKWER1UVF6cWFzTDlTeVA4RkRHV256akdJRm5EUm11M0NONHVJeUtWZ0U5ZDVtdU84Q04yN2p3c2cyMk1pUzZsYmpwRkHSAYQBQVVfeXFMTTc4b0Q3T2gwdUNQMVljVG5JUXhTY0NwM3YtcjFTaVpJbzR0VFQ5aTYxcWVNbHpTN19kd1ZRQU1xaUdnYzVRMnRUNkdtRVhQWU4yMTQ0TkRHanZ6Y011SExsa0hwRmVTbnRSeEpNZEhEMUNSNGZNVnBlZDJxWkNTTUVVZVc5?oc=5) |
 | 2026-12-01 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 : guide complet de conformité pour 2025 - sosafe-awareness.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXVZWXE1YklMcF9CR2thVlJ0cWM3RC15X1lYbXpRczQtUDROVEtGUVNYOVc4X21GaWxKMkVOVGwtSlo0VW1iZk9xQmlNcC1HTllTandDZDRBVHI5UnlUMWY2YXpoQkFPd0l0VWgwdkpHeG9WbXdzbEs1WDhBR2F4aWhGVQ?oc=5) |
+| 2026-11-25 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Directive NIS 2 : périmètre, obligations et mise en conformité - GitLab](https://news.google.com/rss/articles/CBMiakFVX3lxTE9peFVUeGk3MmdCTm1nYjdjazNMVUlueUV4aWtXbFFyRlUzb1RYVmpBNVFYR28xMHduNjNQdTRnRzkwV0ZSVVNISTVRT2hjU1RBNXBZYmt5SE5kZkRxTDk3ZVFBSGdDMWYyQVE?oc=5) |
 | 2026-11-25 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Loi Résilience et NIS 2, le guichet unique ANSSI-CNIL adopté - Linformatique.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVHFRVWpETldvVWQ3eThMZXFqVEJkMDNYWVlOSzJvTlpUZ0tlcHhMd1JJakYxUlNUVFFPNVFCVTV6eGR1MUdFVVl4OWk1bkc3T3E0TWxhYmh5UWt2Nkoyazk5UEF1N3REN01oRDFWOWhjQnRodXM2WmotZlpGTllOSEhB?oc=5) |
 | 2026-11-24 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 : l’Anssi lance un parcours d’accompagnement gratuit - incyber news](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaDIyN0dsUG9Kd2FWOTZIblluaWlVU1hRTUFGZFFSWm5ndTVsbGNWal9TLU1MQmdjaVloWjFnMlJ2UjZsWTVXS0JzM2VmQVJoZFBOeEVWT1RLZzZ5N1NDcnhuT2NZZmpDOTdRWTVoNkhQSmFZS05lUnM4YXBjUGpjZ01FQQ?oc=5) |
 | 2026-11-24 | NIS 2 | Presse - NIS 2 (Google Actualités) | [L'Anssi ouvre un parcours gratuit pour préparer les quelque 15 000 entités concernées par NIS 2 - IT Social](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSW05QVRGODBEN0FvTWFRM1NRdC16bDY0WG45VWh5OW9sNTd0VFlBVHNHX2o2RVlGZlNwV1JJUC0wQUVKMU42dlF3bmg0Ql9pcnhaWVJvdnIzVlIwNEdqVDUtSDBBbXQwb3l3Z0RNYkJ6UVBMZ0hibUhEcWNkQUFLelJodm5SU0UxTTRFQVA1dWY0LXhlaV82cWZraGlvVFN2Mkg1LVA5SUplUWQyODBDRlZZT2prQ2VUMy1OVk5jVnpLclJ5UjN0MTBPeWloNHZJZHBoN3lNSW9ZRmw5dzlmZlhNMlg?oc=5) |
