@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 24/12/2026 13:08 UTC — 275 élément(s) sur 60 jours_
+_Mise à jour : 25/12/2026 12:58 UTC — 277 élément(s) sur 60 jours_
 
 ## UE
 
@@ -154,6 +154,8 @@ _Mise à jour : 24/12/2026 13:08 UTC — 275 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-24 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 et RH : formation des dirigeants et des salariés, arrivées et départs, preuves à conserver - dpo partage](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMTN4T2xNVC1fYUVxcGZQQXE0cUZqNXRHRVVETDNGOHppcklBN3kyMmc3QU42VEREU2NJRjIyVG1WSHpQTnp0TngzSkFuTGZlQzJ6bFBVaVJfdXkwcXQ5QXhRWXFQdVZkVU9ZdUtzd0NtT0FySjNkeGo3TmdSVk9KQl9GeTRCUUtaSmdSZWcxemI2SGNZ?oc=5) |
+| 2026-12-24 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Cybersécurité des sous-traitants : trois coûts pour les PME - Économie Matin](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVVI0bF9JVnhUX1FZTThnemkxb2tha3dGbzF5Q25HaHVUa3pGMGE1NU94VzQ3M2Rib1JYOXlfWS1rWld5dVBWQ0g5RmFVTzU3SmVSa2kwZTQ4NWFkZDI3aVBfaFdoZHBrRFM5RWxyYXJtSXVHNm1aSHBxTnZHMDlUUGEycnQwMzFIM0k3ZA?oc=5) |
 | 2026-12-23 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 : quel article lire après le vote de la loi de transposition du 15 décembre 2026 - dpo partage](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lcGxPNXpNNjMwYmtRcHRHUVV0TXVjVnZMeE5hSExBRzRDNENjR2RZYjg4djZNY19OUC11RVlOVnBPREdDVGtiekFraW4wREtSbWF3?oc=5) |
 | 2026-12-21 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Collectivités territoriales et NIS2 en 2026 : 55,2 % des communes ont un DPO déclaré - dpo partage](https://news.google.com/rss/articles/CBMicEFVX3lxTFBhU3NSVE5rT0YwRDVqRTlkREV1T1F0OFBjMnlZZHl3SDYzS2FSRWszSFVYcXh2WG9kbzBFRkRGdVhCQnpkZ0NFQmNSZzRXLVRDdlI1VWxyMnRITW5NYmtvUjdJdElzYlBzY1BrOVdianI?oc=5) |
 | 2026-12-21 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Neue Cybersicherheitspflichten in Europa: NIS2 wird ernst – Was Unternehmen jetzt tun müssen – und wofür die Geschäftsführung haftet - Xpert.Digital - Konrad Wolfenstein](https://news.google.com/rss/articles/CBMijgFBVV95cUxQejRFWHpNV3FWYWNIbzFZTVVQa29MX3VGSkROT3dSUmpSdGRzRHhhM1hXczVVR25sMnlQNlJCLXJQR3VlY3ZrYnZHOEVmT3RHajF4VGdoc0Q3SkVvN3c0OG11ay1HTGx4T1RvR1hzaVRfbjRuc0NWR3YtSFNzYXJ3QmN6VTVUdUNMcENNUDBB0gGWAUFVX3lxTE1FZDk1dmM0cGdGNk5ibEh5NHRmeW5Qd2JuOWxqQlpDOUw1clVpNE0wYVhBU09UdmNfUVlOM2xIZ2Z0Mlo0WUtDeWd3bF82bG5Db2lnUlBIVllxNG9nenJfS1RyM2tDWWMtN2JjcVB4UmpXaG51NmVoV0ZVY0E1ZlYxWGlnbHo2bWFLZmZzYjJqTmVUQlNxQQ?oc=5) |
