@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 25/12/2026 12:58 UTC — 277 élément(s) sur 60 jours_
+_Mise à jour : 26/12/2026 12:19 UTC — 277 élément(s) sur 60 jours_
 
 ## UE
 
@@ -22,6 +22,7 @@ _Mise à jour : 25/12/2026 12:58 UTC — 277 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-26 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0301 DU 26 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/9ov9ahva8j7824cbs3uymteiek71yutb6xubwr70.html) |
 | 2026-12-24 | NIS 2 | Assemblée nationale - dossier loi Résilience (NIS 2) | [La page « Assemblée nationale - dossier loi Résilience (NIS 2) » a été modifiée](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731) |
 | 2026-12-24 | NIS 2, Agroalimentaire | ANSSI - MesServicesCyber NIS 2 | [La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée](https://messervices.cyber.gouv.fr/nis2/) |
 | 2026-12-24 | NIS 2, Agroalimentaire | ANSSI - MonEspaceNIS2 | [La page « ANSSI - MonEspaceNIS2 » a été modifiée](https://monespacenis2.cyber.gouv.fr/) |
@@ -154,6 +155,7 @@ _Mise à jour : 25/12/2026 12:58 UTC — 277 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-25 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Loi Résilience : ce que la transposition de NIS2 change pour 15 000 entités - Hogan Lovells Cadwalader](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlBGQWxZUzZVUjBZcnMxRjFqVE13Z181WGp5Nl9wWUVCOFNLLXE2SG1abUdLQndfRU5fS3MtQ25uZnpzd2lHeU51ZHVXZTdrQ2hhenotVEZHOWxadXFCckV1c2VJLXZ2TXpSTkktbENadzk4RDJydXpCZ1ZTdUJWejJVUlRhMTZ2Qkg2MDNwMUZVTWVpay1tVEoyOHNpLXZRWmdLMUkyaF82S0VTcmc?oc=5) |
 | 2026-12-24 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 et RH : formation des dirigeants et des salariés, arrivées et départs, preuves à conserver - dpo partage](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMTN4T2xNVC1fYUVxcGZQQXE0cUZqNXRHRVVETDNGOHppcklBN3kyMmc3QU42VEREU2NJRjIyVG1WSHpQTnp0TngzSkFuTGZlQzJ6bFBVaVJfdXkwcXQ5QXhRWXFQdVZkVU9ZdUtzd0NtT0FySjNkeGo3TmdSVk9KQl9GeTRCUUtaSmdSZWcxemI2SGNZ?oc=5) |
 | 2026-12-24 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Cybersécurité des sous-traitants : trois coûts pour les PME - Économie Matin](https://news.google.com/rss/articles/CBMijAFBVV95cUxNVVI0bF9JVnhUX1FZTThnemkxb2tha3dGbzF5Q25HaHVUa3pGMGE1NU94VzQ3M2Rib1JYOXlfWS1rWld5dVBWQ0g5RmFVTzU3SmVSa2kwZTQ4NWFkZDI3aVBfaFdoZHBrRFM5RWxyYXJtSXVHNm1aSHBxTnZHMDlUUGEycnQwMzFIM0k3ZA?oc=5) |
 | 2026-12-23 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 : quel article lire après le vote de la loi de transposition du 15 décembre 2026 - dpo partage](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lcGxPNXpNNjMwYmtRcHRHUVV0TXVjVnZMeE5hSExBRzRDNENjR2RZYjg4djZNY19OUC11RVlOVnBPREdDVGtiekFraW4wREtSbWF3?oc=5) |
@@ -290,8 +292,6 @@ _Mise à jour : 25/12/2026 12:58 UTC — 277 élément(s) sur 60 jours_
 | 2026-11-03 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Actualités Directive NIS 2 et RGPD - dpo partage](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXgzNFhvRDhWdTFfUUNYVk9XTUF1dWNBV2U0NVR1Z2l0SUIwT3ExM1p3dVhEcUFtZXFuSS0yWnBOQ2ZXZHZJamNVeWpvNFYyME5iWjBEcEJaVkxsRzVKSl9OamdnUThHY0d6VUdtRjE3dEoxcE5KZDlaeXU3QnJpbUdZcHJiYXg1?oc=5) |
 | 2026-11-02 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 : la conformité se mesure à la réalité des accès, pas aux politiques de sécurité - IT Social](https://news.google.com/rss/articles/CBMivgFBVV95cUxNb29OUG81YS05bEVDQ0xZTFg5S1hLcElDVXR3MEFYcW9lMVpZQU5ubDFpcXZPYW5XVnQ0T0pRMjVMRFotN3Z6Q01wcmIxOWU5S2wwb3R5amI0bl9zY3NvcWlRSzh5ZDBOemlGUnpHNWhmb1ZqSlJ1YVFTYzc0TTFOZDZJWHA3eHJtNHFrdlpuemUzOGl6dVR1SVBMSlpQbDVzNHFJV09XMGRyXzh3bnRQOFFUWHpTVlJaYTFlRlVn?oc=5) |
 | 2026-10-29 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2, REC, DORA : la fin du sursis pour les organisations - Maddyness](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QVzBjMjV6X2JBMEdxam1nSVdlZk5PZzhYcHF1M2JnV0plRVNVRllkRWNXNTdRS3J2a1h5SV9VX3BON2xwUjNGamJmVi0?oc=5) |
-| 2026-10-27 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 dans lindustrie : transformer la contrainte en opportunité - 4CAD GROUP - Aerocontact.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdE1UWmpyNzRJdGZUN05kT2hqVnczZS1YQzJNUzhrd3RvYU5qWnhJdlNnYzQ2UWtKVFZyRnprNlhmQklhcHlBWldSTHV6c3UzT2t5aFQ4VEYyaUc1dEZrblNmX0JMUzlrRV91MjNQOENSdjFDYTR3UXhvaDhzMGtLcHB0cHM3dGtNMHpGSlBRZlpzS0d2R01kaW9ZRHM1TE9FcWdraUxKRQ?oc=5) |
-| 2026-10-27 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Maxéville : le MEDEF 54 organise un afterwork pour décrypter la directive NIS2 - La Gazette France](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzJWVHZjaHIzUXpESnIyZ29tRTIzNFU5RmJ4M1pmLWNUSnhFNmk4cE5FcVpEVlk3cUVZWHlmbXlfeDcyVmhEbGE2bGNTUERrVHA1WUpXbl8zeC1wOEgyZTVNU2JDSHJRdVNGQmpzSFVOTHJ0SVRMZGpwNktZdDA5OVFVbGhDc19mWFU0ZEZ2eEZKbGFTQm9DcFVsX09lc3ppNzZSOU00SEtzYmdmT0ZJUnJkU21vQQ?oc=5) |
 
 ## Sources surveillées (13)
 
