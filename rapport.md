@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 28/12/2026 15:26 UTC — 283 élément(s) sur 60 jours_
+_Mise à jour : 29/12/2026 14:27 UTC — 286 élément(s) sur 60 jours_
 
 ## UE
 
@@ -22,6 +22,8 @@ _Mise à jour : 28/12/2026 15:26 UTC — 283 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-29 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
+| 2026-12-29 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0303 DU 29 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/fcodzbhzyj86rr3o2750bowalgphxsdtb97kjsnj.html) |
 | 2026-12-28 | NIS 2, Agroalimentaire | ANSSI - MesServicesCyber NIS 2 | [La page « ANSSI - MesServicesCyber NIS 2 » a été modifiée](https://messervices.cyber.gouv.fr/nis2/) |
 | 2026-12-28 | NIS 2, Agroalimentaire | ANSSI - MonEspaceNIS2 | [La page « ANSSI - MonEspaceNIS2 » a été modifiée](https://monespacenis2.cyber.gouv.fr/) |
 | 2026-12-28 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
@@ -160,6 +162,7 @@ _Mise à jour : 28/12/2026 15:26 UTC — 283 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-29 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 SPST : ce que change la loi résilience votée les 14 et 15 décembre 2026 - dpo partage](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGpfT3F0Vy15VUxpTTNLU0dJNko1MHU4ejU4ek9PVFhRQkRFSU0yT0RWUFVFZk45ZWJnalVGU0RfSGpua2dWYTN3OGFkNUh0TzdjQzQ3bWl6X19TaEJ1NWl6RDk1d3JtNG1OQ2Jmb29UTjNtbmJQRFUyMEZadFFFVkZWVFdIZ3dnSEt0QQ?oc=5) |
 | 2026-12-28 | NIS 2 | Presse - NIS 2 (Google Actualités) | [L’héritage de Sánchez en cybersécurité : les lois en suspens de Feijóo et la facture millionnaire que réclame Bruxelles - Demócrata](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2xxeFgxelJ6SjZ2Tms3MFFwNl80RmkzRmhjenFXeDNSWUtUb0VzekZvSkhULTBiQnZ3RHNGTUF1TWUtTnRrX3B0NzctR2dHWFVGSzRJUGtPSk55UjZmeENOQXZtdnZuWFM5QmVBRnhfZThtSjhQQ21rb3hFZzJUUV96a285QlY3Qk1vbkk0VHE3LUlHaEN3NWJPMjBLVTVPRWVDVXRqSy1vNUhLNjhqRThIeWhneTdLSksyeWdLcUtLeTJrYUw3eFBVekc0aWFvUG94UHRKOXFUY1FnVUFDcUdsNU1jRDNJVXJmVdIB8gFBVV95cUxQSUNDYWhMQlBEalE0S25vOVJROTRPWEFIeXZ5QXhUMWp2MkdVQWFlM0xrSnZacE5XNzkxTXoteVdOTURkcmpOLWd5Sm1DaURSUGtxRGp1TllVcjhYYWpoQUhPY01OdjhCRGNDajhLOUdWYU1DMDA1eFhyRWlLWlFaZWtUV2hxWDB0R3A2RU5sWE1fSzVsNUdBM3ZfVkNnanFxXzZxTDRwd21haTRvVHlxTndkM1V3SEJFQ1pfaFBxQUo2dlFleGE0RlVHV25Tb21ab0I5Tk14ZV94cmx4TEdHUkRYWWg3WExfS2F2UXpNZzRMUQ?oc=5) |
 | 2026-12-25 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Loi Résilience : ce que la transposition de NIS2 change pour 15 000 entités - Hogan Lovells Cadwalader](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlBGQWxZUzZVUjBZcnMxRjFqVE13Z181WGp5Nl9wWUVCOFNLLXE2SG1abUdLQndfRU5fS3MtQ25uZnpzd2lHeU51ZHVXZTdrQ2hhenotVEZHOWxadXFCckV1c2VJLXZ2TXpSTkktbENadzk4RDJydXpCZ1ZTdUJWejJVUlRhMTZ2Qkg2MDNwMUZVTWVpay1tVEoyOHNpLXZRWmdLMUkyaF82S0VTcmc?oc=5) |
 | 2026-12-25 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 dans lindustrie : transformer la contrainte en opportunité - Aerocontact.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdE1UWmpyNzRJdGZUN05kT2hqVnczZS1YQzJNUzhrd3RvYU5qWnhJdlNnYzQ2UWtKVFZyRnprNlhmQklhcHlBWldSTHV6c3UzT2t5aFQ4VEYyaUc1dEZrblNmX0JMUzlrRV91MjNQOENSdjFDYTR3UXhvaDhzMGtLcHB0cHM3dGtNMHpGSlBRZlpzS0d2R01kaW9ZRHM1TE9FcWdraUxKRQ?oc=5) |
