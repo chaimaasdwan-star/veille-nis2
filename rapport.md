@@ -1,10 +1,11 @@
 # Veille NIS 2
-_Mise à jour : 30/12/2026 13:34 UTC — 288 élément(s) sur 60 jours_
+_Mise à jour : 31/12/2026 13:49 UTC — 291 élément(s) sur 60 jours_
 
 ## UE
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-31 | (à vérifier) | ENISA - actualités | [La page « ENISA - actualités » a été modifiée](https://www.enisa.europa.eu/news) |
 | 2026-12-19 | (à vérifier) | ENISA - actualités | [La page « ENISA - actualités » a été modifiée](https://www.enisa.europa.eu/news) |
 | 2026-12-18 | (à vérifier) | ENISA - actualités | [La page « ENISA - actualités » a été modifiée](https://www.enisa.europa.eu/news) |
 | 2026-12-11 | NIS 2 | Commission européenne - page NIS 2 | [La page « Commission européenne - page NIS 2 » a été modifiée](https://digital-strategy.ec.europa.eu/en/policies/nis2-directive) |
@@ -22,6 +23,7 @@ _Mise à jour : 30/12/2026 13:34 UTC — 288 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-31 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0305 DU 31 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/9phjceqxxttydm0i8zn6pp19fcoteq4676rqnt4v.html) |
 | 2026-12-30 | (à vérifier) | Assemblée nationale - dossier loi Résilience (NIS 2) | [La page « Assemblée nationale - dossier loi Résilience (NIS 2) » a été modifiée](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731) |
 | 2026-12-30 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0304 DU 30 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/1pctr8sjnhge0rm99ce86qik4gzqfdst15osuzjd.html) |
 | 2026-12-29 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
@@ -164,6 +166,7 @@ _Mise à jour : 30/12/2026 13:34 UTC — 288 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2026-12-31 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Loi Résilience promulguée : les dates d’entrée en vigueur de la loi n° 2026-1234 - dpo partage](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOUdtb1QySEFDUzB2SEpybUptdEdJM004VFJ6dVY5U2diOWxsQTNaUDRNZEZmbkR4ZERQSlhfb3FfNTJ4UnozcFdLTEhNU2NiM2IzTDFfRDRRYkdzaUlDaVM1VENNTmVNa3RMcWdSUUJnZUJRVWxCU2hjandudDlKSE9wMlNCVTJXMHc?oc=5) |
 | 2026-12-29 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 SPST : ce que change la loi résilience votée les 14 et 15 décembre 2026 - dpo partage](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGpfT3F0Vy15VUxpTTNLU0dJNko1MHU4ejU4ek9PVFhRQkRFSU0yT0RWUFVFZk45ZWJnalVGU0RfSGpua2dWYTN3OGFkNUh0TzdjQzQ3bWl6X19TaEJ1NWl6RDk1d3JtNG1OQ2Jmb29UTjNtbmJQRFUyMEZadFFFVkZWVFdIZ3dnSEt0QQ?oc=5) |
 | 2026-12-28 | NIS 2 | Presse - NIS 2 (Google Actualités) | [L’héritage de Sánchez en cybersécurité : les lois en suspens de Feijóo et la facture millionnaire que réclame Bruxelles - Demócrata](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2xxeFgxelJ6SjZ2Tms3MFFwNl80RmkzRmhjenFXeDNSWUtUb0VzekZvSkhULTBiQnZ3RHNGTUF1TWUtTnRrX3B0NzctR2dHWFVGSzRJUGtPSk55UjZmeENOQXZtdnZuWFM5QmVBRnhfZThtSjhQQ21rb3hFZzJUUV96a285QlY3Qk1vbkk0VHE3LUlHaEN3NWJPMjBLVTVPRWVDVXRqSy1vNUhLNjhqRThIeWhneTdLSksyeWdLcUtLeTJrYUw3eFBVekc0aWFvUG94UHRKOXFUY1FnVUFDcUdsNU1jRDNJVXJmVdIB8gFBVV95cUxQSUNDYWhMQlBEalE0S25vOVJROTRPWEFIeXZ5QXhUMWp2MkdVQWFlM0xrSnZacE5XNzkxTXoteVdOTURkcmpOLWd5Sm1DaURSUGtxRGp1TllVcjhYYWpoQUhPY01OdjhCRGNDajhLOUdWYU1DMDA1eFhyRWlLWlFaZWtUV2hxWDB0R3A2RU5sWE1fSzVsNUdBM3ZfVkNnanFxXzZxTDRwd21haTRvVHlxTndkM1V3SEJFQ1pfaFBxQUo2dlFleGE0RlVHV25Tb21ab0I5Tk14ZV94cmx4TEdHUkRYWWg3WExfS2F2UXpNZzRMUQ?oc=5) |
 | 2026-12-25 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Loi Résilience : ce que la transposition de NIS2 change pour 15 000 entités - Hogan Lovells Cadwalader](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlBGQWxZUzZVUjBZcnMxRjFqVE13Z181WGp5Nl9wWUVCOFNLLXE2SG1abUdLQndfRU5fS3MtQ25uZnpzd2lHeU51ZHVXZTdrQ2hhenotVEZHOWxadXFCckV1c2VJLXZ2TXpSTkktbENadzk4RDJydXpCZ1ZTdUJWejJVUlRhMTZ2Qkg2MDNwMUZVTWVpay1tVEoyOHNpLXZRWmdLMUkyaF82S0VTcmc?oc=5) |

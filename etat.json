@@ -3005,11 +3005,42 @@
    ],
    "date": "2026-12-30T03:27:32+00:00",
    "type": "article"
+  },
+  "https://www.enisa.europa.eu/news#2026-12-31": {
+   "titre": "La page « ENISA - actualités » a été modifiée",
+   "lien": "https://www.enisa.europa.eu/news",
+   "source": "ENISA - actualités",
+   "pays": "UE",
+   "themes": [
+    "(à vérifier)"
+   ],
+   "date": "2026-12-31T13:48:58.379273+00:00",
+   "type": "page modifiée"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOUdtb1QySEFDUzB2SEpybUptdEdJM004VFJ6dVY5U2diOWxsQTNaUDRNZEZmbkR4ZERQSlhfb3FfNTJ4UnozcFdLTEhNU2NiM2IzTDFfRDRRYkdzaUlDaVM1VENNTmVNa3RMcWdSUUJnZUJRVWxCU2hjandudDlKSE9wMlNCVTJXMHc?oc=5": {
+   "titre": "Loi Résilience promulguée : les dates d’entrée en vigueur de la loi n° 2026-1234 - dpo partage",
+   "source": "Presse - NIS 2 (Google Actualités)",
+   "pays": "Presse",
+   "themes": [
+    "NIS 2"
+   ],
+   "date": "2026-12-31T09:25:56+00:00",
+   "type": "article"
+  },
+  "https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/9phjceqxxttydm0i8zn6pp19fcoteq4676rqnt4v.html": {
+   "titre": "[LEGIFRANCE] JORF No 0305 DU 31 DECEMBRE 2026",
+   "source": "Journal officiel - sommaire quotidien",
+   "pays": "France",
+   "themes": [
+    "Agroalimentaire"
+   ],
+   "date": "2026-12-31T05:14:26+00:00",
+   "type": "article"
   }
  },
  "pages": {
   "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive": "e8f7c508d2f9bba3e56d6c40994a1921ae89cfec3919ad7f7653fe6a770141c0",
-  "https://www.enisa.europa.eu/news": "a5c3de82472db19d2947578655b28e387e0af51abf3b1571a7c6f8e3aedb1ada",
+  "https://www.enisa.europa.eu/news": "8266144615ce4570d3e24aac286fe7e71b76ef2188813eec949a30691c7762a2",
   "https://cyber.gouv.fr/la-directive-nis-2": "c96383d964dffc18c9ecb20e230f3ec239a0f515e7ccfdfabfc71a8e2edda844",
   "https://monespacenis2.cyber.gouv.fr/": "8f4aaf10b70599ebf1cc6ef18005bebe0115eafdeb7e471c036e8b73ceff6296",
   "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731": "021469d1f4ec821321e21a1e712a057518ab57425db0731cb5b824233b51a5a5",
@@ -3021,79 +3052,79 @@
    "depuis": "2026-11-02T13:32:36.518909+00:00",
    "dernier_changement": "2026-12-11T22:46:54.928567+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:32.119986+00:00"
+   "derniere_verif": "2026-12-31T13:48:58.173620+00:00"
   },
   "https://www.enisa.europa.eu/news": {
    "depuis": "2026-11-02T13:32:36.850106+00:00",
-   "dernier_changement": "2026-12-19T11:24:14.961221+00:00",
+   "dernier_changement": "2026-12-31T13:48:58.379253+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:32.327637+00:00"
+   "derniere_verif": "2026-12-31T13:48:58.379253+00:00"
   },
   "https://cert.cyber.gouv.fr/feed/": {
    "depuis": "2026-11-02T13:32:37.138087+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:32.406028+00:00"
+   "derniere_verif": "2026-12-31T13:48:58.522942+00:00"
   },
   "https://www.service-public.gouv.fr/abonnements/rss/actu-actu-pro.rss": {
    "depuis": "2026-11-02T13:32:38.519383+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:34.080738+00:00"
+   "derniere_verif": "2026-12-31T13:49:00.549846+00:00"
   },
   "https://cyber.gouv.fr/actualites/": {
    "depuis": "2026-11-02T13:32:39.273270+00:00",
    "dernier_changement": "2026-12-29T14:27:12.597880+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:34.718443+00:00"
+   "derniere_verif": "2026-12-31T13:49:00.974676+00:00"
   },
   "https://cyber.gouv.fr/la-directive-nis-2": {
    "depuis": "2026-11-02T13:32:40.165751+00:00",
    "dernier_changement": "2026-12-28T15:25:52.821365+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:35.817469+00:00"
+   "derniere_verif": "2026-12-31T13:49:01.936507+00:00"
   },
   "https://monespacenis2.cyber.gouv.fr/": {
    "depuis": "2026-11-02T13:32:41.777185+00:00",
    "dernier_changement": "2026-12-28T15:25:55.119216+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:38.141163+00:00"
+   "derniere_verif": "2026-12-31T13:49:04.736823+00:00"
   },
   "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731": {
    "depuis": "2026-11-02T13:32:42.343778+00:00",
    "dernier_changement": "2026-12-30T13:34:39.709017+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:39.709017+00:00"
+   "derniere_verif": "2026-12-31T13:49:07.265270+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:42.896607+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:40.222408+00:00"
+   "derniere_verif": "2026-12-31T13:49:07.747249+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2+agroalimentaire&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:43.181826+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:40.509325+00:00"
+   "derniere_verif": "2026-12-31T13:49:07.988639+00:00"
   },
   "https://kill-the-newsletter.com/feeds/xsvkrhjdxrg6xayccm5zncq5ha0naayexxddpzbl.xml": {
    "depuis": "2026-11-02T13:32:43.605091+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:40.866535+00:00"
+   "derniere_verif": "2026-12-31T13:49:08.542180+00:00"
   },
   "https://messervices.cyber.gouv.fr/nis2/": {
    "depuis": "2026-11-02T17:28:55.527890+00:00",
    "dernier_changement": "2026-12-28T15:25:57.133219+00:00",
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:39.538021+00:00"
+   "derniere_verif": "2026-12-31T13:49:06.779592+00:00"
   },
   "https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth.xml": {
    "depuis": "2026-11-02T17:39:12.129449+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2026-12-30T13:34:41.888397+00:00"
+   "derniere_verif": "2026-12-31T13:49:09.833021+00:00"
   }
  }
 }
