@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 31/12/2026 13:49 UTC — 291 élément(s) sur 60 jours_
+_Mise à jour : 01/01/2027 14:24 UTC — 292 élément(s) sur 60 jours_
 
 ## UE
 
@@ -23,6 +23,7 @@ _Mise à jour : 31/12/2026 13:49 UTC — 291 élément(s) sur 60 jours_
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2027-01-01 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0001 DU 01 JANVIER 2027](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/vqgktcnfqttk7dx34jy87mqjskwcl5g67hmza5sr.html) |
 | 2026-12-31 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0305 DU 31 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/9phjceqxxttydm0i8zn6pp19fcoteq4676rqnt4v.html) |
 | 2026-12-30 | (à vérifier) | Assemblée nationale - dossier loi Résilience (NIS 2) | [La page « Assemblée nationale - dossier loi Résilience (NIS 2) » a été modifiée](https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731) |
 | 2026-12-30 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0304 DU 30 DECEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/1pctr8sjnhge0rm99ce86qik4gzqfdst15osuzjd.html) |
@@ -160,15 +161,16 @@ _Mise à jour : 31/12/2026 13:49 UTC — 291 élément(s) sur 60 jours_
 | 2026-11-04 | NIS 2 | ANSSI - page NIS 2 | [La page « ANSSI - page NIS 2 » a été modifiée](https://cyber.gouv.fr/la-directive-nis-2) |
 | 2026-11-04 | NIS 2 | ANSSI - actualités | [La page « ANSSI - actualités » a été modifiée](https://cyber.gouv.fr/actualites/) |
 | 2026-11-04 | Agroalimentaire | Journal officiel - sommaire quotidien | [[LEGIFRANCE] JORF No 0258 DU 04 NOVEMBRE 2026](https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/ykuju759mpid8gfv7m0ku8pre3ajrd3qtn2rvlv1.html) |
-| 2026-11-02 | NIS 2 | Newsletter ANSSI (MesServicesCyber) | [💌 Confirmez votre abonnement à la newsletter MesServicesCyber](https://kill-the-newsletter.com/feeds/xsvkrhjdxrg6xayccm5zncq5ha0naayexxddpzbl/entries/zlv9mxy4w5amwsq1tn71otttf1j2vyk3srkumr9n.html) |
 
 ## Presse
 
 | Date | Thème | Source | Titre |
 |---|---|---|---|
+| 2027-01-01 | NIS 2 | Presse - NIS 2 (Google Actualités) | [AI Act, NIS2, DORA, Data Act : les échéances de 2027 pour les DSI - InformatiqueNews](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYy1CaFlJTkZHTzVGZ2R1YXE3OFNUM29YVnhCM05mNWlxQmc4bjZZUmpMOXcxdkVVSHE4TF9hN2pHTEU0RlREQWNYaGU0VWQyNG9oUFNrNDQ0Q2dfNkZJdnVoRjdDcl8wUVpnMDNacjlONHdISm56RVNwemV0eFhDOGtYMW1WZw?oc=5) |
 | 2026-12-31 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Loi Résilience promulguée : les dates d’entrée en vigueur de la loi n° 2026-1234 - dpo partage](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOUdtb1QySEFDUzB2SEpybUptdEdJM004VFJ6dVY5U2diOWxsQTNaUDRNZEZmbkR4ZERQSlhfb3FfNTJ4UnozcFdLTEhNU2NiM2IzTDFfRDRRYkdzaUlDaVM1VENNTmVNa3RMcWdSUUJnZUJRVWxCU2hjandudDlKSE9wMlNCVTJXMHc?oc=5) |
 | 2026-12-29 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 SPST : ce que change la loi résilience votée les 14 et 15 décembre 2026 - dpo partage](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUGpfT3F0Vy15VUxpTTNLU0dJNko1MHU4ejU4ek9PVFhRQkRFSU0yT0RWUFVFZk45ZWJnalVGU0RfSGpua2dWYTN3OGFkNUh0TzdjQzQ3bWl6X19TaEJ1NWl6RDk1d3JtNG1OQ2Jmb29UTjNtbmJQRFUyMEZadFFFVkZWVFdIZ3dnSEt0QQ?oc=5) |
 | 2026-12-28 | NIS 2 | Presse - NIS 2 (Google Actualités) | [L’héritage de Sánchez en cybersécurité : les lois en suspens de Feijóo et la facture millionnaire que réclame Bruxelles - Demócrata](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2xxeFgxelJ6SjZ2Tms3MFFwNl80RmkzRmhjenFXeDNSWUtUb0VzekZvSkhULTBiQnZ3RHNGTUF1TWUtTnRrX3B0NzctR2dHWFVGSzRJUGtPSk55UjZmeENOQXZtdnZuWFM5QmVBRnhfZThtSjhQQ21rb3hFZzJUUV96a285QlY3Qk1vbkk0VHE3LUlHaEN3NWJPMjBLVTVPRWVDVXRqSy1vNUhLNjhqRThIeWhneTdLSksyeWdLcUtLeTJrYUw3eFBVekc0aWFvUG94UHRKOXFUY1FnVUFDcUdsNU1jRDNJVXJmVdIB8gFBVV95cUxQSUNDYWhMQlBEalE0S25vOVJROTRPWEFIeXZ5QXhUMWp2MkdVQWFlM0xrSnZacE5XNzkxTXoteVdOTURkcmpOLWd5Sm1DaURSUGtxRGp1TllVcjhYYWpoQUhPY01OdjhCRGNDajhLOUdWYU1DMDA1eFhyRWlLWlFaZWtUV2hxWDB0R3A2RU5sWE1fSzVsNUdBM3ZfVkNnanFxXzZxTDRwd21haTRvVHlxTndkM1V3SEJFQ1pfaFBxQUo2dlFleGE0RlVHV25Tb21ab0I5Tk14ZV94cmx4TEdHUkRYWWg3WExfS2F2UXpNZzRMUQ?oc=5) |
+| 2026-12-26 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 : Comment se conformer à la directive ? - Le Monde Informatique](https://news.google.com/rss/articles/CBMikwFBVV95cUxPT3FURVA0bmtGTmFacmRPcE5HR29VRXBQbXROR1dyampZVGtFUXUwLS1KWWdLellERWlZcHdwY1Fwd054V0Zud0U0blZWaG00U0dFLUF1VHRMLWFoWjVvVGdPXzc5Z2p5dmR4VUt6S2l1eTcybW9pWldBZ0oyUDNFMi1HMURjQlB3QUZXWUlBX1pmNHc?oc=5) |
 | 2026-12-25 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Loi Résilience : ce que la transposition de NIS2 change pour 15 000 entités - Hogan Lovells Cadwalader](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlBGQWxZUzZVUjBZcnMxRjFqVE13Z181WGp5Nl9wWUVCOFNLLXE2SG1abUdLQndfRU5fS3MtQ25uZnpzd2lHeU51ZHVXZTdrQ2hhenotVEZHOWxadXFCckV1c2VJLXZ2TXpSTkktbENadzk4RDJydXpCZ1ZTdUJWejJVUlRhMTZ2Qkg2MDNwMUZVTWVpay1tVEoyOHNpLXZRWmdLMUkyaF82S0VTcmc?oc=5) |
 | 2026-12-25 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 dans lindustrie : transformer la contrainte en opportunité - Aerocontact.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQdE1UWmpyNzRJdGZUN05kT2hqVnczZS1YQzJNUzhrd3RvYU5qWnhJdlNnYzQ2UWtKVFZyRnprNlhmQklhcHlBWldSTHV6c3UzT2t5aFQ4VEYyaUc1dEZrblNmX0JMUzlrRV91MjNQOENSdjFDYTR3UXhvaDhzMGtLcHB0cHM3dGtNMHpGSlBRZlpzS0d2R01kaW9ZRHM1TE9FcWdraUxKRQ?oc=5) |
 | 2026-12-24 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 et RH : formation des dirigeants et des salariés, arrivées et départs, preuves à conserver - dpo partage](https://news.google.com/rss/articles/CBMilAFBVV95cUxPMTN4T2xNVC1fYUVxcGZQQXE0cUZqNXRHRVVETDNGOHppcklBN3kyMmc3QU42VEREU2NJRjIyVG1WSHpQTnp0TngzSkFuTGZlQzJ6bFBVaVJfdXkwcXQ5QXhRWXFQdVZkVU9ZdUtzd0NtT0FySjNkeGo3TmdSVk9KQl9GeTRCUUtaSmdSZWcxemI2SGNZ?oc=5) |
@@ -305,7 +307,6 @@ _Mise à jour : 31/12/2026 13:49 UTC — 291 élément(s) sur 60 jours_
 | 2026-11-04 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Conscio Technologies présente un nouveau livre blanc sur NIS2 - Solutions-Numeriques](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEZlWWE5VkhiM1B4OUtrT2QydGZ0ZnpQWWdTaF9hd0RXMElVVG1HX2pmNGN5Sk5OMXR6elNwMk93MW9HbEdscUl6RHpEOU5lc1A3R1l1SElhbWtTa09mNkJYQUZEMjVwMm5Qbll0MzZaYkVTUnBldXRMaUIwRnEzNi1MR080MmNEZUhNblh6WEEteW1rdzF0UDQ5UlVSU0JiczJyTEJ3ZWxtdUlyaVBweg?oc=5) |
 | 2026-11-03 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 en hémicycle en cas de rejet du budget - Projet Arcadie](https://news.google.com/rss/articles/CBMie0FVX3lxTE9JMXJISFdVekwwSjRXcDg1bmJhQm9IQTJYbWoyOXlUQV9USmRYVnl3M1hJcDBYbjRLRVRTaUZ3bS1DMW1WNXZ6R1Jrc3pNOWR0TE5PV0xETUZaUXFqTUxpZVUtNVA1MUNDMmxpME5XTVVSN0dtSlJhTVRDYw?oc=5) |
 | 2026-11-03 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Actualités Directive NIS 2 et RGPD - dpo partage](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXgzNFhvRDhWdTFfUUNYVk9XTUF1dWNBV2U0NVR1Z2l0SUIwT3ExM1p3dVhEcUFtZXFuSS0yWnBOQ2ZXZHZJamNVeWpvNFYyME5iWjBEcEJaVkxsRzVKSl9OamdnUThHY0d6VUdtRjE3dEoxcE5KZDlaeXU3QnJpbUdZcHJiYXg1?oc=5) |
-| 2026-11-02 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS2 : la conformité se mesure à la réalité des accès, pas aux politiques de sécurité - IT Social](https://news.google.com/rss/articles/CBMivgFBVV95cUxNb29OUG81YS05bEVDQ0xZTFg5S1hLcElDVXR3MEFYcW9lMVpZQU5ubDFpcXZPYW5XVnQ0T0pRMjVMRFotN3Z6Q01wcmIxOWU5S2wwb3R5amI0bl9zY3NvcWlRSzh5ZDBOemlGUnpHNWhmb1ZqSlJ1YVFTYzc0TTFOZDZJWHA3eHJtNHFrdlpuemUzOGl6dVR1SVBMSlpQbDVzNHFJV09XMGRyXzh3bnRQOFFUWHpTVlJaYTFlRlVn?oc=5) |
 
 ## Sources surveillées (13)
 
