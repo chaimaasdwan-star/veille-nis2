@@ -1,5 +1,5 @@
 # Veille NIS 2
-_Mise à jour : 01/01/2027 14:24 UTC — 292 élément(s) sur 60 jours_
+_Mise à jour : 02/01/2027 12:55 UTC — 290 élément(s) sur 60 jours_
 
 ## UE
 
@@ -305,8 +305,6 @@ _Mise à jour : 01/01/2027 14:24 UTC — 292 élément(s) sur 60 jours_
 | 2026-11-06 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Cloud & Cyber Security Expo Paris : NIS2, identité, IA et souveraineté au programme des 18 et 19 novembre - IT Social](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT3pscUh5VmpJWW13N0lKYVhSeEltREs3cU0yVmtZU0pmc3NuOWhYZjY4TFB3TTdhNjByWENYWkNXSWV0anNRMTlzOGZMWlJ0QklySjktdTFMZEFlaEJobGUtQ1BTcjRFMjFpSWxOSVdSYjFNZElVRWxDVDFobXlYdWZCMW5tdXc2eDFHQWkwTnRoOWVoWTVPVTBaTVJRSHJKT3VRUXJJS3JCenozTktEMjI5V3Y3MTU4RDlKYmpsVXFYUk5IQjRFdTl1UldwMU5KdHdjYjhqbw?oc=5) |
 | 2026-11-05 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2, le projet de loi de retour le 9 novembre - Silicon.fr](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjlXenpTUXF2SW1MOFlpdGVrYzZRdnJEclpka3pBaGpJR0lpSlM4Q2hGU212Z0NjdVJndHFxdy05bmZVWTZ5V2NwVUJleGctQ2tqb2xKX0E5bU1GR1RLZDNwdTREdF9IY2FvTFhDcy1xbkgyOUtZaERrOEJPQmtmd2ZXamExbnpId0t0emRoX3llTkt3UzR4YWlFZ9IBoAFBVV95cUxOWjBkRWpzWUlDeTBDaHluMW5Dc3JRbks2M0k0aFp1VV9sLURzRXREV2RvQ2ZMTXc1Y1k1U01OZEVWczZnamllMlJqSDZRbmV1cUxyRGxWSXhweTBwQ05aRGNhd1JPa0FRR2NySF9IXzZ0eWFPU05EemtYR2E4enZ2UFJDZnd3cHZuX1RxdnQxbEE5anVIY2VlMk05VDA3bHd0?oc=5) |
 | 2026-11-04 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Conscio Technologies présente un nouveau livre blanc sur NIS2 - Solutions-Numeriques](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEZlWWE5VkhiM1B4OUtrT2QydGZ0ZnpQWWdTaF9hd0RXMElVVG1HX2pmNGN5Sk5OMXR6elNwMk93MW9HbEdscUl6RHpEOU5lc1A3R1l1SElhbWtTa09mNkJYQUZEMjVwMm5Qbll0MzZaYkVTUnBldXRMaUIwRnEzNi1MR080MmNEZUhNblh6WEEteW1rdzF0UDQ5UlVSU0JiczJyTEJ3ZWxtdUlyaVBweg?oc=5) |
-| 2026-11-03 | NIS 2 | Presse - NIS 2 (Google Actualités) | [NIS 2 en hémicycle en cas de rejet du budget - Projet Arcadie](https://news.google.com/rss/articles/CBMie0FVX3lxTE9JMXJISFdVekwwSjRXcDg1bmJhQm9IQTJYbWoyOXlUQV9USmRYVnl3M1hJcDBYbjRLRVRTaUZ3bS1DMW1WNXZ6R1Jrc3pNOWR0TE5PV0xETUZaUXFqTUxpZVUtNVA1MUNDMmxpME5XTVVSN0dtSlJhTVRDYw?oc=5) |
-| 2026-11-03 | NIS 2 | Presse - NIS 2 (Google Actualités) | [Actualités Directive NIS 2 et RGPD - dpo partage](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXgzNFhvRDhWdTFfUUNYVk9XTUF1dWNBV2U0NVR1Z2l0SUIwT3ExM1p3dVhEcUFtZXFuSS0yWnBOQ2ZXZHZJamNVeWpvNFYyME5iWjBEcEJaVkxsRzVKSl9OamdnUThHY0d6VUdtRjE3dEoxcE5KZDlaeXU3QnJpbUdZcHJiYXg1?oc=5) |
 
 ## Sources surveillées (13)
 

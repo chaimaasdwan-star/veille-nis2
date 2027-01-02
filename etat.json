@@ -1,15 +1,5 @@
 {
  "articles": {
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXgzNFhvRDhWdTFfUUNYVk9XTUF1dWNBV2U0NVR1Z2l0SUIwT3ExM1p3dVhEcUFtZXFuSS0yWnBOQ2ZXZHZJamNVeWpvNFYyME5iWjBEcEJaVkxsRzVKSl9OamdnUThHY0d6VUdtRjE3dEoxcE5KZDlaeXU3QnJpbUdZcHJiYXg1?oc=5": {
-   "titre": "Actualités Directive NIS 2 et RGPD - dpo partage",
-   "source": "Presse - NIS 2 (Google Actualités)",
-   "pays": "Presse",
-   "themes": [
-    "NIS 2"
-   ],
-   "date": "2026-11-03T01:52:30+00:00",
-   "type": "article"
-  },
   "https://cyber.gouv.fr/actualites/#2026-11-04": {
    "titre": "La page « ANSSI - actualités » a été modifiée",
    "lien": "https://cyber.gouv.fr/actualites/",
@@ -31,16 +21,6 @@
    ],
    "date": "2026-11-04T06:54:41.530299+00:00",
    "type": "page modifiée"
-  },
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JMXJISFdVekwwSjRXcDg1bmJhQm9IQTJYbWoyOXlUQV9USmRYVnl3M1hJcDBYbjRLRVRTaUZ3bS1DMW1WNXZ6R1Jrc3pNOWR0TE5PV0xETUZaUXFqTUxpZVUtNVA1MUNDMmxpME5XTVVSN0dtSlJhTVRDYw?oc=5": {
-   "titre": "NIS 2 en hémicycle en cas de rejet du budget - Projet Arcadie",
-   "source": "Presse - NIS 2 (Google Actualités)",
-   "pays": "Presse",
-   "themes": [
-    "NIS 2"
-   ],
-   "date": "2026-11-03T12:18:41+00:00",
-   "type": "article"
   },
   "https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth/entries/ykuju759mpid8gfv7m0ku8pre3ajrd3qtn2rvlv1.html": {
    "titre": "[LEGIFRANCE] JORF No 0258 DU 04 NOVEMBRE 2026",
@@ -3062,79 +3042,79 @@
    "depuis": "2026-11-02T13:32:36.518909+00:00",
    "dernier_changement": "2026-12-11T22:46:54.928567+00:00",
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:35.863318+00:00"
+   "derniere_verif": "2027-01-02T12:55:39.830544+00:00"
   },
   "https://www.enisa.europa.eu/news": {
    "depuis": "2026-11-02T13:32:36.850106+00:00",
    "dernier_changement": "2026-12-31T13:48:58.379253+00:00",
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:36.320192+00:00"
+   "derniere_verif": "2027-01-02T12:55:39.955370+00:00"
   },
   "https://cert.cyber.gouv.fr/feed/": {
    "depuis": "2026-11-02T13:32:37.138087+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:36.617554+00:00"
+   "derniere_verif": "2027-01-02T12:55:40.081173+00:00"
   },
   "https://www.service-public.gouv.fr/abonnements/rss/actu-actu-pro.rss": {
    "depuis": "2026-11-02T13:32:38.519383+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:38.015435+00:00"
+   "derniere_verif": "2027-01-02T12:55:41.650054+00:00"
   },
   "https://cyber.gouv.fr/actualites/": {
    "depuis": "2026-11-02T13:32:39.273270+00:00",
    "dernier_changement": "2026-12-29T14:27:12.597880+00:00",
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:38.475907+00:00"
+   "derniere_verif": "2027-01-02T12:55:42.394058+00:00"
   },
   "https://cyber.gouv.fr/la-directive-nis-2": {
    "depuis": "2026-11-02T13:32:40.165751+00:00",
    "dernier_changement": "2026-12-28T15:25:52.821365+00:00",
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:39.811388+00:00"
+   "derniere_verif": "2027-01-02T12:55:42.881215+00:00"
   },
   "https://monespacenis2.cyber.gouv.fr/": {
    "depuis": "2026-11-02T13:32:41.777185+00:00",
    "dernier_changement": "2026-12-28T15:25:55.119216+00:00",
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:42.708302+00:00"
+   "derniere_verif": "2027-01-02T12:55:45.489907+00:00"
   },
   "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731": {
    "depuis": "2026-11-02T13:32:42.343778+00:00",
    "dernier_changement": "2026-12-30T13:34:39.709017+00:00",
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:44.473976+00:00"
+   "derniere_verif": "2027-01-02T12:55:48.664205+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:42.896607+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:45.063800+00:00"
+   "derniere_verif": "2027-01-02T12:55:49.114788+00:00"
   },
   "https://news.google.com/rss/search?q=NIS2+agroalimentaire&hl=fr&gl=FR&ceid=FR:fr": {
    "depuis": "2026-11-02T13:32:43.181826+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:45.348739+00:00"
+   "derniere_verif": "2027-01-02T12:55:49.345645+00:00"
   },
   "https://kill-the-newsletter.com/feeds/xsvkrhjdxrg6xayccm5zncq5ha0naayexxddpzbl.xml": {
    "depuis": "2026-11-02T13:32:43.605091+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:45.693623+00:00"
+   "derniere_verif": "2027-01-02T12:55:49.899728+00:00"
   },
   "https://messervices.cyber.gouv.fr/nis2/": {
    "depuis": "2026-11-02T17:28:55.527890+00:00",
    "dernier_changement": "2026-12-28T15:25:57.133219+00:00",
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:44.220230+00:00"
+   "derniere_verif": "2027-01-02T12:55:47.639538+00:00"
   },
   "https://kill-the-newsletter.com/feeds/94qldn9tgfsjr78nkstg63mg9mlnjh5rel2pueth.xml": {
    "depuis": "2026-11-02T17:39:12.129449+00:00",
    "dernier_changement": null,
    "ok": true,
-   "derniere_verif": "2027-01-01T14:24:46.593278+00:00"
+   "derniere_verif": "2027-01-02T12:55:51.408706+00:00"
   }
  }
 }
